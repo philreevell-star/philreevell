@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-11-23T12:53:34Z",
+  "phase": "post-election",
+  "ballot_label": "House result",
+  "ballot": "Democrats have won at least 258 seats to Republicans' 173, their largest House majority since 1992, after Chuck Hubbard defeated Rep. Virginia Foxx in North Carolina on Nov. 22. Four races are uncalled: one each in Minnesota and Tennessee, and two Louisiana seats going to December runoffs (AP, via ABC News, Nov. 22)",
+  "ballot_short": "Dem 258 · 4 uncalled",
+  "senate_label": "Senate",
+  "senate": "Democrats hold 56 seats (AP, Nov. 22) after the AP called Alaska for Mary Peltola on Nov. 17, with 50.1% of first-choice votes to Dan Sullivan's 45.8% and about 99% counted. Sullivan has not conceded; the state aims to certify on Nov. 25 (Newsweek)",
+  "approval_label": "Trump approval (polls)",
+  "approval": "37% approve, 62% disapprove among registered voters (35%–61% among all adult citizens) in the Economist/YouGov poll of Nov. 13–16. Reuters/Ipsos had 32% approve in a four-day poll released Nov. 16, one point above its low for him (via USA Today Network, Nov. 19). The Silver Bulletin average stood at 37.6% (Nov. 12, via Newsweek)",
+  "approval_short": "37% · Economist/YouGov",
+  "gop_2028": "Vance, Rubio",
+  "dem_2028": "Newsom, Buttigieg, Beshear, AOC",
+  "ledger_source": "AP count via ABC News (Nov. 22), Alaska call via Newsweek (Nov. 17), Economist/YouGov tables (Nov. 13–16), Reuters/Ipsos via USA Today Network on Yahoo News (Nov. 19), Silver Bulletin via Newsweek (Nov. 12)",
+  "headlines": [
+    {
+      "outlet": "ABC News / AP",
+      "headline": "Democrats clinch a historic House majority of at least 258 seats",
+      "short": "Democrats reach 258 House seats, their biggest majority since 1992.",
+      "summary": "Democrat Chuck Hubbard's defeat of Republican Rep. Virginia Foxx in North Carolina on Sunday gave Democrats at least 258 seats, a gain of 44 and their best result in decades; four races remain uncalled. Hakeem Jeffries is expected to be elected Speaker on Jan. 3. Incoming minority leader Jim Jordan said House Republicans \"will fight for American families\".",
+      "url": "https://abcnews.com/Politics/wireStory/democrats-clinch-historic-house-majority-258-seats-largest-138361835"
+    },
+    {
+      "outlet": "Newsweek",
+      "headline": "Mary Peltola wins Alaska Senate race",
+      "short": "AP calls Alaska for Peltola, giving Democrats 56 Senate seats.",
+      "summary": "The AP called the race for Democrat Mary Peltola on Nov. 17, with 50.1% of first-choice votes to Republican Sen. Dan Sullivan's 45.8%. She becomes the first Alaska Native elected to the Senate and the first Democrat to win a Senate race in Alaska since 2008. Sullivan's campaign said it would wait \"until every legal vote is counted and certified\"; Trump had called the contest \"rigged\".",
+      "url": "https://www.newsweek.com/mary-peltola-wins-alaska-senate-race-what-comes-next-12731595"
+    },
+    {
+      "outlet": "CBS News",
+      "headline": "Trump, Xi and Putin meet in China but appear to achieve little",
+      "short": "Trump, Xi and Putin hold a rare three-way meeting in Shenzhen.",
+      "summary": "The three leaders met for about 90 minutes at the APEC summit on Nov. 19. A joint statement said there \"can be no winners in a nuclear war\" and backed higher oil and gas output, but Putin said Russia would not negotiate with Ukraine after a strike on the Crimean bridge. Trump rated the meeting a 12 out of 10; Sen. Tim Kaine said Putin \"is not a friend\".",
+      "url": "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/"
+    },
+    {
+      "outlet": "CBS News",
+      "headline": "Democrats split over using funding deadline to end the Iran war",
+      "short": "Democrats divided on tying the Dec. 11 funding bill to the Iran war.",
+      "summary": "Some Democrats, including Sens. Chris Van Hollen and Tim Kaine, want the Dec. 11 government funding deadline used to restrict money for the Iran war; Rep. Rosa DeLauro, the incoming Appropriations chair, favours a short extension to February and warns voters may not believe a shutdown ends the war. A White House official said Democrats \"have no agenda\" for Americans.",
+      "url": "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/"
+    },
+    {
+      "outlet": "NPR",
+      "headline": "A second judge blocks Trump's arch",
+      "short": "Judge blocks Trump's 250-foot arch, saying it's unlikely to survive in court.",
+      "summary": "U.S. District Judge Leonie Brinkema said on Nov. 20 she would grant Arlington County a preliminary injunction against the planned 250-foot arch at Memorial Circle, calling the environmental review a \"rushed job\" and noting the lack of congressional approval. The Justice Department said it would appeal immediately; the White House said it would keep making the case for the monument.",
+      "url": "https://www.opb.org/article/2026/11/20/trump-arch-blocked-by-virginia-judge/"
+    }
+  ],
+  "podcasts": [
+    {
+      "show": "The Rest Is Politics: US",
+      "summary": "\"Trump, Xi and Putin: Who Really Won?\" (Nov 19) — who was in charge when the three leaders met together for the first time, and what the meeting means for the future of Ukraine.",
+      "url": "https://podcasts.apple.com/us/podcast/trump-xi-and-putin-who-really-won/id1743030473?i=1000802969014"
+    },
+    {
+      "show": "Checks and Balance (The Economist)",
+      "summary": "\"How can Democrats build on the midterms?\" (Nov 20) — the party's future seen from its moderate wing, with ideas from Rahm Emanuel, former US ambassador to Japan, and a gathering of centrist commentators.",
+      "url": "https://shows.acast.com/checksandbalance/episodes/how-can-democrats-build-on-the-midterms"
+    }
+  ],
+  "wildcard": "Walking up to Vladimir Putin in Shenzhen, Trump asked \"Who is that?\" before adding \"He's my friend\" — and later told NBC the meeting rated a 12 on a scale of zero to 10 (CBS News).",
+  "week_photo": {
+    "src": "photos/2026-11-11-veterans-day-arlington.jpg",
+    "alt": "President Trump stands beside a red, white and blue wreath, with colour guards and flags behind him, at the Veterans Day ceremony at Arlington National Cemetery on November 11, 2026.",
+    "caption": "Trump at the Veterans Day ceremony, Arlington National Cemetery, Nov 11 — Official White House Photo",
+    "long_caption": "President Trump at the Veterans Day ceremony at Arlington National Cemetery, November 11, 2026 — Official White House Photo by Andrea Hanks, United States Government Work",
+    "link": "https://www.flickr.com/photos/whitehouse/55647772312",
+    "position": "35% 30%"
+  },
+  "context": "A week of system failures put security in the news. Between Nov. 12 and 17, a Microsoft 365 outage, the FAA's nationwide ground stop, banking and Zelle interruptions, an NSA network disruption and an Apple Pay and iCloud failure hit in quick succession; officials said there was no evidence of a coordinated attack, and National Cyber Director Sean Cairncross resigned on Nov. 19. On Nov. 21 Trump said the FBI's National Crime Information Center had been hacked, which a law enforcement source confirmed to ABC; the FBI declined to comment. And Nvidia, in its first results since Jensen Huang's resignation, reported $115.8 billion in quarterly revenue on Nov. 17, ahead of forecasts, as investors watched for signs of strain in the AI boom.",
+  "context_sources": [
+    {
+      "label": "Latin Times: tech outages and cyber director's resignation",
+      "url": "https://latintimes.com/sean-cairncross-resigns-kirsten-davies-successor-601622"
+    },
+    {
+      "label": "ABC News: FBI crime database hacked",
+      "url": "https://abcnews.com/US/fbis-national-crime-database-targeted-hack-trump/story?id=138347810"
+    },
+    {
+      "label": "Forbes: Nvidia quarterly results",
+      "url": "https://www.forbes.com/sites/fionariley/2026/11/17/nvidia-reports-strong-1158-billion-quarterly-revenue-in-first-earnings-post-jensen-huang/"
+    },
+    {
+      "label": "ABC News: This Week with DNI Jay Clayton on the outages",
+      "url": "https://abcnews.com/Politics/week-transcript-11-22-26-director-national-intelligence/story?id=138345755"
+    }
+  ]
+}
