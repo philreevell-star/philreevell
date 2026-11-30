@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-11-30T12:53:27Z",
+  "phase": "post-election",
+  "ballot_label": "House result",
+  "ballot": "Democrats have won at least 259 seats after the AP called Tennessee's 4th District for Victoria Broderick over Rep. Scott DesJarlais on Nov. 24. Three races remain open: Louisiana's 5th and 6th go to Dec. 12 runoffs, and in Minnesota's 1st, where Democrat Jake Johnson leads Rep. Brad Finstad by just over 300 votes, a recount runs Nov. 30–Dec. 3 (Yahoo News, updated Nov. 25)",
+  "ballot_short": "Dem 259 · 3 uncalled",
+  "senate_label": "Senate",
+  "senate": "Democrats will hold 56 seats to Republicans' 44. Alaska certified Mary Peltola's win on Nov. 23, 144,583 votes (50.1%) to 132,022 (45.8%), and Sen. Dan Sullivan conceded on Nov. 24; the deadline for an election contest in court is Dec. 3 (Newsweek, Nov. 24–25)",
+  "approval_label": "Trump approval (polls)",
+  "approval": "35% approve, 63% disapprove among registered voters (33%–63% among all adults) in the Economist/YouGov poll of Nov. 20–23, a net of −28 that YouGov calls his lowest in either term. The Silver Bulletin average stood at 35.9% on Nov. 25 (via Newsweek, Nov. 26); the RealClearPolitics average was 37.9% approve, 59.6% disapprove (via Newsweek, Nov. 25)",
+  "approval_short": "35% · Economist/YouGov",
+  "gop_2028": "Vance, Rubio",
+  "dem_2028": "Newsom, Buttigieg, Beshear, AOC",
+  "ledger_source": "House count via Yahoo News (updated Nov. 25), Alaska certification and concession via Newsweek (Nov. 24–25), Economist/YouGov (Nov. 20–23), Silver Bulletin via Newsweek (Nov. 25), RealClearPolitics via Newsweek (Nov. 25)",
+  "headlines": [
+    {
+      "outlet": "Yahoo News",
+      "headline": "Democrats flip another seat to expand their historic House majority",
+      "short": "Democrats reach at least 259 House seats as DesJarlais loses in Tennessee.",
+      "summary": "The AP called Tennessee's 4th District for Democrat Victoria Broderick on Nov. 24, ousting Republican Rep. Scott DesJarlais by a few hundred votes and taking Democrats to at least 259 seats. Three races are unresolved: two Louisiana runoffs on Dec. 12 and Minnesota's 1st, where Rep. Brad Finstad has requested a recount that runs Nov. 30 to Dec. 3, with certification on Dec. 8.",
+      "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html"
+    },
+    {
+      "outlet": "Newsweek",
+      "headline": "Dan Sullivan concedes Alaska Senate race while citing election probes",
+      "short": "Sullivan concedes after Alaska certifies Peltola's Senate win.",
+      "summary": "A day after Alaska certified Democrat Mary Peltola's 12,561-vote win, Republican Sen. Dan Sullivan said on Nov. 24 that he accepts \"the results certified by the Division of Elections\", while adding that ongoing federal and state investigations should answer \"the questions that remain\". Peltola will be the first Alaska Native elected to the Senate, giving Democrats 56 seats.",
+      "url": "https://www.yahoo.com/news/politics/articles/dan-sullivan-concedes-alaska-senate-044742948.html"
+    },
+    {
+      "outlet": "FOX 5 DC",
+      "headline": "Congress returns Monday: Shutdown deadline, leadership race and Nvidia hearings",
+      "short": "Congress returns facing a Dec. 11 shutdown deadline.",
+      "summary": "Lawmakers return from Thanksgiving with until Dec. 11 to pass spending bills and avoid what would be the fourth shutdown of Trump's second term. Some Democrats want to limit funding for the Iran war, while the administration is seeking an extra $350 billion for defense. Jensen Huang, reinstated as Nvidia's CEO, faces questions from House committees about the scandal and chips reaching China.",
+      "url": "https://www.fox5dc.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings"
+    },
+    {
+      "outlet": "Fox News",
+      "headline": "Schumer, Van Hollen battle for 28 votes in historic Senate Democratic leadership showdown",
+      "short": "Senate Democrats choose between Schumer and Van Hollen on Dec. 1.",
+      "summary": "Senate Democrats vote by secret ballot on Dec. 1 in the first contested race for their leader in three decades; the winner needs 28 votes. Chuck Schumer says he has the votes, while Chris Van Hollen calls himself the underdog. A Hill tally cited by Yahoo News on Nov. 25 had 15 public backers for Schumer, five for Van Hollen and 34 undeclared.",
+      "url": "https://www.foxnews.com/politics/schumer-boasts-early-advantage-senate-power-struggle-dem-rival-warns-against-coronation"
+    },
+    {
+      "outlet": "TIME",
+      "headline": "'Not a Close Case': Judge Strikes Down Trump Administration's Targeting of ABC",
+      "short": "Judge halts the FCC's early review of ABC station licenses.",
+      "summary": "U.S. District Judge Loren AliKhan granted ABC a preliminary injunction against the FCC's early review of the licenses of its eight local stations, writing that \"this is not a close case\" and that the process risked chilling a broadcaster's speech. The FCC called the ruling \"wrong on the facts and wrong on the law\"; ABC News called it a victory for the First Amendment.",
+      "url": "https://time.com/article/2026/11/26/fcc-abc-disney-broadcast-license-early-review-judge-injunction"
+    }
+  ],
+  "podcasts": [
+    {
+      "show": "The Daily (New York Times)",
+      "summary": "\"Too Big to Fire: Jensen Huang's Return to Nvidia\" (Nov 24) — Tripp Mickle and Jonathan Swan on how Nvidia's board reinstated Huang after a pressure campaign led by President Trump, and what it shows about power in the AI age.",
+      "url": "https://podcasts.apple.com/us/podcast/too-big-to-fire-jensen-huangs-return-to-nvidia/id1200361736?i=1000803767035"
+    },
+    {
+      "show": "The Rest Is Politics: US",
+      "summary": "\"RFK Jr: The Man Who Brought Back Measles?\" (Nov 26) — Anthony Scaramucci and Katty Kay ask whether measles' return is a wake-up call for Make America Healthy Again, and whether RFK Jr could be next on the Democrats' impeachment list.",
+      "url": "https://podcasts.apple.com/us/podcast/the-rest-is-politics-us/id1743030473"
+    }
+  ],
+  "wildcard": "For the first time in its history, the Macy's Thanksgiving Day Parade, in its 100th edition, was postponed: high winds moved it from Thursday to Saturday (Business Insider).",
+  "week_photo": {
+    "src": "photos/2026-11-11-veterans-day-arlington.jpg",
+    "alt": "President Trump stands beside a red, white and blue wreath, with colour guards and flags behind him, at the Veterans Day ceremony at Arlington National Cemetery on November 11, 2026.",
+    "caption": "Trump at the Veterans Day ceremony, Arlington National Cemetery, Nov 11 — Official White House Photo",
+    "long_caption": "President Trump at the Veterans Day ceremony at Arlington National Cemetery, November 11, 2026 — Official White House Photo by Andrea Hanks, United States Government Work",
+    "link": "https://www.flickr.com/photos/whitehouse/55647772312",
+    "position": "35% 30%"
+  },
+  "context": "A powerful storm disrupted the Thanksgiving getaway: on Nov. 26 more than 960,000 households lost power, mostly in Pennsylvania, New Jersey, Maryland and Virginia, more than 2,300 flights were delayed and 451 cancelled, and the Macy's parade was postponed to Saturday. In business, Nvidia reinstated Jensen Huang as chief executive days after his resignation over an alleged affair with a woman suspected of ties to Chinese intelligence; House committee chairs want answers on a \"potential breach of our national security\", and he is due to be questioned this week. Congress returns on Nov. 30 with an 11-day run to the Dec. 11 funding deadline.",
+  "context_sources": [
+    {
+      "label": "Business Insider (via Yahoo News): Thanksgiving storms",
+      "url": "https://www.yahoo.com/news/weather-news/articles/storms-disrupt-thanksgiving-flight-delays-230636756.html"
+    },
+    {
+      "label": "Axios: Huang agrees to face Congress",
+      "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+    },
+    {
+      "label": "FOX 5 DC: Congress returns",
+      "url": "https://www.fox5dc.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings"
+    }
+  ]
+}

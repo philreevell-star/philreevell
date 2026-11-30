@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-11-23T12:53:34Z",
+  "generated_at": "2026-11-30T12:53:27Z",
   "phase": "post-election",
   "ballot_label": "House result",
-  "ballot": "Democrats have won at least 258 seats to Republicans' 173, their largest House majority since 1992, after Chuck Hubbard defeated Rep. Virginia Foxx in North Carolina on Nov. 22. Four races are uncalled: one each in Minnesota and Tennessee, and two Louisiana seats going to December runoffs (AP, via ABC News, Nov. 22)",
-  "ballot_short": "Dem 258 · 4 uncalled",
+  "ballot": "Democrats have won at least 259 seats after the AP called Tennessee's 4th District for Victoria Broderick over Rep. Scott DesJarlais on Nov. 24. Three races remain open: Louisiana's 5th and 6th go to Dec. 12 runoffs, and in Minnesota's 1st, where Democrat Jake Johnson leads Rep. Brad Finstad by just over 300 votes, a recount runs Nov. 30–Dec. 3 (Yahoo News, updated Nov. 25)",
+  "ballot_short": "Dem 259 · 3 uncalled",
   "senate_label": "Senate",
-  "senate": "Democrats hold 56 seats (AP, Nov. 22) after the AP called Alaska for Mary Peltola on Nov. 17, with 50.1% of first-choice votes to Dan Sullivan's 45.8% and about 99% counted. Sullivan has not conceded; the state aims to certify on Nov. 25 (Newsweek)",
+  "senate": "Democrats will hold 56 seats to Republicans' 44. Alaska certified Mary Peltola's win on Nov. 23, 144,583 votes (50.1%) to 132,022 (45.8%), and Sen. Dan Sullivan conceded on Nov. 24; the deadline for an election contest in court is Dec. 3 (Newsweek, Nov. 24–25)",
   "approval_label": "Trump approval (polls)",
-  "approval": "37% approve, 62% disapprove among registered voters (35%–61% among all adult citizens) in the Economist/YouGov poll of Nov. 13–16. Reuters/Ipsos had 32% approve in a four-day poll released Nov. 16, one point above its low for him (via USA Today Network, Nov. 19). The Silver Bulletin average stood at 37.6% (Nov. 12, via Newsweek)",
-  "approval_short": "37% · Economist/YouGov",
+  "approval": "35% approve, 63% disapprove among registered voters (33%–63% among all adults) in the Economist/YouGov poll of Nov. 20–23, a net of −28 that YouGov calls his lowest in either term. The Silver Bulletin average stood at 35.9% on Nov. 25 (via Newsweek, Nov. 26); the RealClearPolitics average was 37.9% approve, 59.6% disapprove (via Newsweek, Nov. 25)",
+  "approval_short": "35% · Economist/YouGov",
   "gop_2028": "Vance, Rubio",
   "dem_2028": "Newsom, Buttigieg, Beshear, AOC",
-  "ledger_source": "AP count via ABC News (Nov. 22), Alaska call via Newsweek (Nov. 17), Economist/YouGov tables (Nov. 13–16), Reuters/Ipsos via USA Today Network on Yahoo News (Nov. 19), Silver Bulletin via Newsweek (Nov. 12)",
+  "ledger_source": "House count via Yahoo News (updated Nov. 25), Alaska certification and concession via Newsweek (Nov. 24–25), Economist/YouGov (Nov. 20–23), Silver Bulletin via Newsweek (Nov. 25), RealClearPolitics via Newsweek (Nov. 25)",
   "headlines": [
     {
-      "outlet": "ABC News / AP",
-      "headline": "Democrats clinch a historic House majority of at least 258 seats",
-      "short": "Democrats reach 258 House seats, their biggest majority since 1992.",
-      "summary": "Democrat Chuck Hubbard's defeat of Republican Rep. Virginia Foxx in North Carolina on Sunday gave Democrats at least 258 seats, a gain of 44 and their best result in decades; four races remain uncalled. Hakeem Jeffries is expected to be elected Speaker on Jan. 3. Incoming minority leader Jim Jordan said House Republicans \"will fight for American families\".",
-      "url": "https://abcnews.com/Politics/wireStory/democrats-clinch-historic-house-majority-258-seats-largest-138361835"
+      "outlet": "Yahoo News",
+      "headline": "Democrats flip another seat to expand their historic House majority",
+      "short": "Democrats reach at least 259 House seats as DesJarlais loses in Tennessee.",
+      "summary": "The AP called Tennessee's 4th District for Democrat Victoria Broderick on Nov. 24, ousting Republican Rep. Scott DesJarlais by a few hundred votes and taking Democrats to at least 259 seats. Three races are unresolved: two Louisiana runoffs on Dec. 12 and Minnesota's 1st, where Rep. Brad Finstad has requested a recount that runs Nov. 30 to Dec. 3, with certification on Dec. 8.",
+      "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html"
     },
     {
       "outlet": "Newsweek",
-      "headline": "Mary Peltola wins Alaska Senate race",
-      "short": "AP calls Alaska for Peltola, giving Democrats 56 Senate seats.",
-      "summary": "The AP called the race for Democrat Mary Peltola on Nov. 17, with 50.1% of first-choice votes to Republican Sen. Dan Sullivan's 45.8%. She becomes the first Alaska Native elected to the Senate and the first Democrat to win a Senate race in Alaska since 2008. Sullivan's campaign said it would wait \"until every legal vote is counted and certified\"; Trump had called the contest \"rigged\".",
-      "url": "https://www.newsweek.com/mary-peltola-wins-alaska-senate-race-what-comes-next-12731595"
+      "headline": "Dan Sullivan concedes Alaska Senate race while citing election probes",
+      "short": "Sullivan concedes after Alaska certifies Peltola's Senate win.",
+      "summary": "A day after Alaska certified Democrat Mary Peltola's 12,561-vote win, Republican Sen. Dan Sullivan said on Nov. 24 that he accepts \"the results certified by the Division of Elections\", while adding that ongoing federal and state investigations should answer \"the questions that remain\". Peltola will be the first Alaska Native elected to the Senate, giving Democrats 56 seats.",
+      "url": "https://www.yahoo.com/news/politics/articles/dan-sullivan-concedes-alaska-senate-044742948.html"
     },
     {
-      "outlet": "CBS News",
-      "headline": "Trump, Xi and Putin meet in China but appear to achieve little",
-      "short": "Trump, Xi and Putin hold a rare three-way meeting in Shenzhen.",
-      "summary": "The three leaders met for about 90 minutes at the APEC summit on Nov. 19. A joint statement said there \"can be no winners in a nuclear war\" and backed higher oil and gas output, but Putin said Russia would not negotiate with Ukraine after a strike on the Crimean bridge. Trump rated the meeting a 12 out of 10; Sen. Tim Kaine said Putin \"is not a friend\".",
-      "url": "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/"
+      "outlet": "FOX 5 DC",
+      "headline": "Congress returns Monday: Shutdown deadline, leadership race and Nvidia hearings",
+      "short": "Congress returns facing a Dec. 11 shutdown deadline.",
+      "summary": "Lawmakers return from Thanksgiving with until Dec. 11 to pass spending bills and avoid what would be the fourth shutdown of Trump's second term. Some Democrats want to limit funding for the Iran war, while the administration is seeking an extra $350 billion for defense. Jensen Huang, reinstated as Nvidia's CEO, faces questions from House committees about the scandal and chips reaching China.",
+      "url": "https://www.fox5dc.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings"
     },
     {
-      "outlet": "CBS News",
-      "headline": "Democrats split over using funding deadline to end the Iran war",
-      "short": "Democrats divided on tying the Dec. 11 funding bill to the Iran war.",
-      "summary": "Some Democrats, including Sens. Chris Van Hollen and Tim Kaine, want the Dec. 11 government funding deadline used to restrict money for the Iran war; Rep. Rosa DeLauro, the incoming Appropriations chair, favours a short extension to February and warns voters may not believe a shutdown ends the war. A White House official said Democrats \"have no agenda\" for Americans.",
-      "url": "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/"
+      "outlet": "Fox News",
+      "headline": "Schumer, Van Hollen battle for 28 votes in historic Senate Democratic leadership showdown",
+      "short": "Senate Democrats choose between Schumer and Van Hollen on Dec. 1.",
+      "summary": "Senate Democrats vote by secret ballot on Dec. 1 in the first contested race for their leader in three decades; the winner needs 28 votes. Chuck Schumer says he has the votes, while Chris Van Hollen calls himself the underdog. A Hill tally cited by Yahoo News on Nov. 25 had 15 public backers for Schumer, five for Van Hollen and 34 undeclared.",
+      "url": "https://www.foxnews.com/politics/schumer-boasts-early-advantage-senate-power-struggle-dem-rival-warns-against-coronation"
     },
     {
-      "outlet": "NPR",
-      "headline": "A second judge blocks Trump's arch",
-      "short": "Judge blocks Trump's 250-foot arch, saying it's unlikely to survive in court.",
-      "summary": "U.S. District Judge Leonie Brinkema said on Nov. 20 she would grant Arlington County a preliminary injunction against the planned 250-foot arch at Memorial Circle, calling the environmental review a \"rushed job\" and noting the lack of congressional approval. The Justice Department said it would appeal immediately; the White House said it would keep making the case for the monument.",
-      "url": "https://www.opb.org/article/2026/11/20/trump-arch-blocked-by-virginia-judge/"
+      "outlet": "TIME",
+      "headline": "'Not a Close Case': Judge Strikes Down Trump Administration's Targeting of ABC",
+      "short": "Judge halts the FCC's early review of ABC station licenses.",
+      "summary": "U.S. District Judge Loren AliKhan granted ABC a preliminary injunction against the FCC's early review of the licenses of its eight local stations, writing that \"this is not a close case\" and that the process risked chilling a broadcaster's speech. The FCC called the ruling \"wrong on the facts and wrong on the law\"; ABC News called it a victory for the First Amendment.",
+      "url": "https://time.com/article/2026/11/26/fcc-abc-disney-broadcast-license-early-review-judge-injunction"
     }
   ],
   "podcasts": [
     {
-      "show": "The Rest Is Politics: US",
-      "summary": "\"Trump, Xi and Putin: Who Really Won?\" (Nov 19) — who was in charge when the three leaders met together for the first time, and what the meeting means for the future of Ukraine.",
-      "url": "https://podcasts.apple.com/us/podcast/trump-xi-and-putin-who-really-won/id1743030473?i=1000802969014"
+      "show": "The Daily (New York Times)",
+      "summary": "\"Too Big to Fire: Jensen Huang's Return to Nvidia\" (Nov 24) — Tripp Mickle and Jonathan Swan on how Nvidia's board reinstated Huang after a pressure campaign led by President Trump, and what it shows about power in the AI age.",
+      "url": "https://podcasts.apple.com/us/podcast/too-big-to-fire-jensen-huangs-return-to-nvidia/id1200361736?i=1000803767035"
     },
     {
-      "show": "Checks and Balance (The Economist)",
-      "summary": "\"How can Democrats build on the midterms?\" (Nov 20) — the party's future seen from its moderate wing, with ideas from Rahm Emanuel, former US ambassador to Japan, and a gathering of centrist commentators.",
-      "url": "https://shows.acast.com/checksandbalance/episodes/how-can-democrats-build-on-the-midterms"
+      "show": "The Rest Is Politics: US",
+      "summary": "\"RFK Jr: The Man Who Brought Back Measles?\" (Nov 26) — Anthony Scaramucci and Katty Kay ask whether measles' return is a wake-up call for Make America Healthy Again, and whether RFK Jr could be next on the Democrats' impeachment list.",
+      "url": "https://podcasts.apple.com/us/podcast/the-rest-is-politics-us/id1743030473"
     }
   ],
-  "wildcard": "Walking up to Vladimir Putin in Shenzhen, Trump asked \"Who is that?\" before adding \"He's my friend\" — and later told NBC the meeting rated a 12 on a scale of zero to 10 (CBS News).",
+  "wildcard": "For the first time in its history, the Macy's Thanksgiving Day Parade, in its 100th edition, was postponed: high winds moved it from Thursday to Saturday (Business Insider).",
   "week_photo": {
     "src": "photos/2026-11-11-veterans-day-arlington.jpg",
     "alt": "President Trump stands beside a red, white and blue wreath, with colour guards and flags behind him, at the Veterans Day ceremony at Arlington National Cemetery on November 11, 2026.",
@@ -70,23 +70,19 @@
     "link": "https://www.flickr.com/photos/whitehouse/55647772312",
     "position": "35% 30%"
   },
-  "context": "A week of system failures put security in the news. Between Nov. 12 and 17, a Microsoft 365 outage, the FAA's nationwide ground stop, banking and Zelle interruptions, an NSA network disruption and an Apple Pay and iCloud failure hit in quick succession; officials said there was no evidence of a coordinated attack, and National Cyber Director Sean Cairncross resigned on Nov. 19. On Nov. 21 Trump said the FBI's National Crime Information Center had been hacked, which a law enforcement source confirmed to ABC; the FBI declined to comment. And Nvidia, in its first results since Jensen Huang's resignation, reported $115.8 billion in quarterly revenue on Nov. 17, ahead of forecasts, as investors watched for signs of strain in the AI boom.",
+  "context": "A powerful storm disrupted the Thanksgiving getaway: on Nov. 26 more than 960,000 households lost power, mostly in Pennsylvania, New Jersey, Maryland and Virginia, more than 2,300 flights were delayed and 451 cancelled, and the Macy's parade was postponed to Saturday. In business, Nvidia reinstated Jensen Huang as chief executive days after his resignation over an alleged affair with a woman suspected of ties to Chinese intelligence; House committee chairs want answers on a \"potential breach of our national security\", and he is due to be questioned this week. Congress returns on Nov. 30 with an 11-day run to the Dec. 11 funding deadline.",
   "context_sources": [
     {
-      "label": "Latin Times: tech outages and cyber director's resignation",
-      "url": "https://latintimes.com/sean-cairncross-resigns-kirsten-davies-successor-601622"
+      "label": "Business Insider (via Yahoo News): Thanksgiving storms",
+      "url": "https://www.yahoo.com/news/weather-news/articles/storms-disrupt-thanksgiving-flight-delays-230636756.html"
     },
     {
-      "label": "ABC News: FBI crime database hacked",
-      "url": "https://abcnews.com/US/fbis-national-crime-database-targeted-hack-trump/story?id=138347810"
+      "label": "Axios: Huang agrees to face Congress",
+      "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
     },
     {
-      "label": "Forbes: Nvidia quarterly results",
-      "url": "https://www.forbes.com/sites/fionariley/2026/11/17/nvidia-reports-strong-1158-billion-quarterly-revenue-in-first-earnings-post-jensen-huang/"
-    },
-    {
-      "label": "ABC News: This Week with DNI Jay Clayton on the outages",
-      "url": "https://abcnews.com/Politics/week-transcript-11-22-26-director-national-intelligence/story?id=138345755"
+      "label": "FOX 5 DC: Congress returns",
+      "url": "https://www.fox5dc.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings"
     }
   ]
 }
