@@ -1,67 +1,72 @@
 {
-  "generated_at": "2026-11-30T12:53:27Z",
+  "generated_at": "2026-12-07T12:49:15Z",
   "phase": "post-election",
   "ballot_label": "House result",
-  "ballot": "Democrats have won at least 259 seats after the AP called Tennessee's 4th District for Victoria Broderick over Rep. Scott DesJarlais on Nov. 24. Three races remain open: Louisiana's 5th and 6th go to Dec. 12 runoffs, and in Minnesota's 1st, where Democrat Jake Johnson leads Rep. Brad Finstad by just over 300 votes, a recount runs Nov. 30–Dec. 3 (Yahoo News, updated Nov. 25)",
-  "ballot_short": "Dem 259 · 3 uncalled",
+  "ballot": "Democrats have 260 seats after the AP called Minnesota's 1st District for Jake Johnson on Dec. 3, following a hand recount that left him 317 votes ahead of Rep. Brad Finstad; the state canvassing board meets Dec. 8 to certify. The last two races, Louisiana's 5th and 6th, go to Dec. 12 runoffs in open seats Trump carried by about 30 points in 2024 (AP via ABC News, Dec. 3; NBC, Dec. 4)",
+  "ballot_short": "Dem 260 · 2 runoffs Dec 12",
   "senate_label": "Senate",
-  "senate": "Democrats will hold 56 seats to Republicans' 44. Alaska certified Mary Peltola's win on Nov. 23, 144,583 votes (50.1%) to 132,022 (45.8%), and Sen. Dan Sullivan conceded on Nov. 24; the deadline for an election contest in court is Dec. 3 (Newsweek, Nov. 24–25)",
+  "senate": "Democrats will hold 56 seats to Republicans' 44 from January, after Alaska certified Mary Peltola's win on Nov. 23 and Sen. Dan Sullivan conceded on Nov. 24 (Newsweek, Nov. 24–25). On Dec. 1 Senate Democrats re-elected Chuck Schumer as their leader over Chris Van Hollen, 38–12 according to three people familiar with the secret ballot (NBC New York, Dec. 1)",
   "approval_label": "Trump approval (polls)",
-  "approval": "35% approve, 63% disapprove among registered voters (33%–63% among all adults) in the Economist/YouGov poll of Nov. 20–23, a net of −28 that YouGov calls his lowest in either term. The Silver Bulletin average stood at 35.9% on Nov. 25 (via Newsweek, Nov. 26); the RealClearPolitics average was 37.9% approve, 59.6% disapprove (via Newsweek, Nov. 25)",
-  "approval_short": "35% · Economist/YouGov",
+  "approval": "37% approve, 60% disapprove among adults in the Economist/YouGov poll of Nov. 27–30 (via Newsweek, Dec. 1); Morning Consult had 41% approve, 57% disapprove among registered voters. The Silver Bulletin average stood at 36% approve, 61% disapprove on Dec. 4, and the RealClearPolitics average at 38.1% approve, 59.5% disapprove on Dec. 1 (via Newsweek)",
+  "approval_short": "37% · Economist/YouGov",
   "gop_2028": "Vance, Rubio",
-  "dem_2028": "Newsom, Buttigieg, Beshear, AOC",
-  "ledger_source": "House count via Yahoo News (updated Nov. 25), Alaska certification and concession via Newsweek (Nov. 24–25), Economist/YouGov (Nov. 20–23), Silver Bulletin via Newsweek (Nov. 25), RealClearPolitics via Newsweek (Nov. 25)",
+  "dem_2028": "Harris, Newsom, AOC, Buttigieg, Beshear",
+  "ledger_source": "House count via AP/ABC News (Dec. 3) and NBC (Dec. 4), Alaska via Newsweek (Nov. 24–25), Senate leadership vote via NBC New York (Dec. 1), Economist/YouGov (Nov. 27–30) and RealClearPolitics via Newsweek (Dec. 1), Silver Bulletin (Dec. 4)",
   "headlines": [
     {
+      "outlet": "ABC News (AP)",
+      "headline": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
+      "short": "Recount confirms Democrat Jake Johnson in Minnesota, taking Democrats to 260 House seats.",
+      "summary": "The AP called Minnesota's 1st District for Jake Johnson on Dec. 3 after a three-day hand recount that left him 317 votes ahead of Republican Rep. Brad Finstad out of about 325,000 cast. It was the last uncalled House race from Nov. 3, giving Democrats 260 seats; the state canvassing board meets Dec. 8 to certify, and two Louisiana runoffs follow on Dec. 12.",
+      "url": "https://abcnews.com/US/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652832"
+    },
+    {
+      "outlet": "NBC New York",
+      "headline": "Schumer reelected as Democratic leader, defeating Van Hollen",
+      "short": "Schumer beats Van Hollen 38–12 to stay Senate Democratic leader.",
+      "summary": "In the first contested race for the post in three decades, Senate Democrats re-elected Chuck Schumer by secret ballot on Dec. 1, 38–12 over Chris Van Hollen according to three people familiar with the count. Schumer called for unity and outlined a 100-day plan on health care and tariffs; Van Hollen said the contest was a chance to talk about \"changes going forward\". President Trump said Schumer \"deserves it\".",
+      "url": "https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/"
+    },
+    {
+      "outlet": "AP (via WSOC-TV)",
+      "headline": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+      "short": "Senators of both parties grill Nvidia's Jensen Huang over China ties.",
+      "summary": "Senators from both parties questioned Huang for more than three hours at the Senate Banking Committee on Dec. 3 over his judgment and his relationship with Alice Huang, a businesswoman suspected of spying for China. Republican Sen. Pete Ricketts told him, \"I don't believe a single word that you say.\" The committee voted, with no one opposed, to subpoena Commerce Secretary Howard Lutnick if he does not appear on Dec. 17.",
+      "url": "https://www.wsoctv.com/news/business/takeaways-combative/DKDFVRUJQM6KPIW7SJFEOEGTQM/"
+    },
+    {
+      "outlet": "ABC News",
+      "headline": "Senate passes 2nd Epstein files transparency bill, sends it to Trump",
+      "short": "Congress passes a second Epstein files bill; Trump undecided.",
+      "summary": "The House passed the Epstein Files Transparency Act II 419–4 on Dec. 1 and the Senate cleared it by unanimous consent a day later. It would let state attorneys general, survivors and members of Congress sue the attorney general over records withheld or redacted. The White House said it would review the bill; on Dec. 4 Trump said it had not reached him and he had not decided whether to sign (Spectrum News).",
+      "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+    },
+    {
       "outlet": "Yahoo News",
-      "headline": "Democrats flip another seat to expand their historic House majority",
-      "short": "Democrats reach at least 259 House seats as DesJarlais loses in Tennessee.",
-      "summary": "The AP called Tennessee's 4th District for Democrat Victoria Broderick on Nov. 24, ousting Republican Rep. Scott DesJarlais by a few hundred votes and taking Democrats to at least 259 seats. Three races are unresolved: two Louisiana runoffs on Dec. 12 and Minnesota's 1st, where Rep. Brad Finstad has requested a recount that runs Nov. 30 to Dec. 3, with certification on Dec. 8.",
-      "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html"
-    },
-    {
-      "outlet": "Newsweek",
-      "headline": "Dan Sullivan concedes Alaska Senate race while citing election probes",
-      "short": "Sullivan concedes after Alaska certifies Peltola's Senate win.",
-      "summary": "A day after Alaska certified Democrat Mary Peltola's 12,561-vote win, Republican Sen. Dan Sullivan said on Nov. 24 that he accepts \"the results certified by the Division of Elections\", while adding that ongoing federal and state investigations should answer \"the questions that remain\". Peltola will be the first Alaska Native elected to the Senate, giving Democrats 56 seats.",
-      "url": "https://www.yahoo.com/news/politics/articles/dan-sullivan-concedes-alaska-senate-044742948.html"
-    },
-    {
-      "outlet": "FOX 5 DC",
-      "headline": "Congress returns Monday: Shutdown deadline, leadership race and Nvidia hearings",
-      "short": "Congress returns facing a Dec. 11 shutdown deadline.",
-      "summary": "Lawmakers return from Thanksgiving with until Dec. 11 to pass spending bills and avoid what would be the fourth shutdown of Trump's second term. Some Democrats want to limit funding for the Iran war, while the administration is seeking an extra $350 billion for defense. Jensen Huang, reinstated as Nvidia's CEO, faces questions from House committees about the scandal and chips reaching China.",
-      "url": "https://www.fox5dc.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings"
-    },
-    {
-      "outlet": "Fox News",
-      "headline": "Schumer, Van Hollen battle for 28 votes in historic Senate Democratic leadership showdown",
-      "short": "Senate Democrats choose between Schumer and Van Hollen on Dec. 1.",
-      "summary": "Senate Democrats vote by secret ballot on Dec. 1 in the first contested race for their leader in three decades; the winner needs 28 votes. Chuck Schumer says he has the votes, while Chris Van Hollen calls himself the underdog. A Hill tally cited by Yahoo News on Nov. 25 had 15 public backers for Schumer, five for Van Hollen and 34 undeclared.",
-      "url": "https://www.foxnews.com/politics/schumer-boasts-early-advantage-senate-power-struggle-dem-rival-warns-against-coronation"
-    },
-    {
-      "outlet": "TIME",
-      "headline": "'Not a Close Case': Judge Strikes Down Trump Administration's Targeting of ABC",
-      "short": "Judge halts the FCC's early review of ABC station licenses.",
-      "summary": "U.S. District Judge Loren AliKhan granted ABC a preliminary injunction against the FCC's early review of the licenses of its eight local stations, writing that \"this is not a close case\" and that the process risked chilling a broadcaster's speech. The FCC called the ruling \"wrong on the facts and wrong on the law\"; ABC News called it a victory for the First Amendment.",
-      "url": "https://time.com/article/2026/11/26/fcc-abc-disney-broadcast-license-early-review-judge-injunction"
+      "headline": "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding",
+      "short": "Congress has until Dec. 11 to settle an Iran war funding fight and avoid a shutdown.",
+      "summary": "Funding runs out on Dec. 11. Some Democrats, led by Sen. Chris Van Hollen, want to oppose any bill that funds the Iran war, while others warn a shutdown would not end it. The main compromise, from Sens. Duckworth, Kaine and Merkley, would bar offensive action against Iran without congressional approval but allow defensive operations. Republicans want more defense money, and Trump could veto limits on his war powers (updated Dec. 4).",
+      "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
     }
   ],
   "podcasts": [
     {
       "show": "The Daily (New York Times)",
-      "summary": "\"Too Big to Fire: Jensen Huang's Return to Nvidia\" (Nov 24) — Tripp Mickle and Jonathan Swan on how Nvidia's board reinstated Huang after a pressure campaign led by President Trump, and what it shows about power in the AI age.",
-      "url": "https://podcasts.apple.com/us/podcast/too-big-to-fire-jensen-huangs-return-to-nvidia/id1200361736?i=1000803767035"
+      "summary": "\"The Public Interrogation of Jensen Huang\" (Dec 4) — a Times reporter who was in the room describes the Senate's pointed questioning of the Nvidia CEO about his personal conduct and possible national security risks.",
+      "url": "https://www.iheart.com/podcast/326-the-daily-28076606/episode/the-public-interrogation-of-jensen-huang-351458830/"
     },
     {
       "show": "The Rest Is Politics: US",
-      "summary": "\"RFK Jr: The Man Who Brought Back Measles?\" (Nov 26) — Anthony Scaramucci and Katty Kay ask whether measles' return is a wake-up call for Make America Healthy Again, and whether RFK Jr could be next on the Democrats' impeachment list.",
-      "url": "https://podcasts.apple.com/us/podcast/the-rest-is-politics-us/id1743030473"
+      "summary": "\"The Epstein Files: The End of Trump's Cover Up?\" (Dec 3) — Katty Kay and Anthony Scaramucci ask whether the Epstein Files Transparency Act 2.0 will deliver justice for survivors, whether Trump will sign it, and whether Nvidia is better off without Jensen Huang.",
+      "url": "https://podcasts.apple.com/us/podcast/the-epstein-files-the-end-of-trumps-cover-up/id1743030473?i=1000805503357"
+    },
+    {
+      "show": "Checks and Balance (The Economist)",
+      "summary": "\"Can Congress get its act together?\" (Dec 4) — after the lame-duck Congress passed permitting reform, which Trump signed, the panel asks whether Washington is seeing glimpses of bipartisanship, with Jensen Huang and a possible shutdown also on the agenda. Subscribers only.",
+      "url": "https://podcasts.apple.com/na/podcast/can-congress-get-its-act-together/id1494037881?i=1000805730445"
     }
   ],
-  "wildcard": "For the first time in its history, the Macy's Thanksgiving Day Parade, in its 100th edition, was postponed: high winds moved it from Thursday to Saturday (Business Insider).",
+  "wildcard": "In nearly 12 hours of closed-door House testimony, Nvidia's Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times, according to the committees' count (NPR, Dec. 5).",
   "week_photo": {
     "src": "photos/2026-11-11-veterans-day-arlington.jpg",
     "alt": "President Trump stands beside a red, white and blue wreath, with colour guards and flags behind him, at the Veterans Day ceremony at Arlington National Cemetery on November 11, 2026.",
@@ -70,19 +75,19 @@
     "link": "https://www.flickr.com/photos/whitehouse/55647772312",
     "position": "35% 30%"
   },
-  "context": "A powerful storm disrupted the Thanksgiving getaway: on Nov. 26 more than 960,000 households lost power, mostly in Pennsylvania, New Jersey, Maryland and Virginia, more than 2,300 flights were delayed and 451 cancelled, and the Macy's parade was postponed to Saturday. In business, Nvidia reinstated Jensen Huang as chief executive days after his resignation over an alleged affair with a woman suspected of ties to Chinese intelligence; House committee chairs want answers on a \"potential breach of our national security\", and he is due to be questioned this week. Congress returns on Nov. 30 with an 11-day run to the Dec. 11 funding deadline.",
+  "context": "The economy unexpectedly shed about 6,000 jobs in November, the third monthly loss of 2026, though unemployment edged down to 4%; September and October were revised down by a combined 78,000. On Dec. 3 Trump signed a bipartisan overhaul of federal permitting that officials say could unlock $1.5 trillion in energy investment, while the top Democrat on the House Natural Resources Committee warned it rolls back environmental protections. The Iran war is in its tenth month: on Dec. 1 Trump said the U.S. could end it whenever it wanted but was \"not looking really for an agreement\", a stance now at the centre of the Dec. 11 funding fight in Congress.",
   "context_sources": [
     {
-      "label": "Business Insider (via Yahoo News): Thanksgiving storms",
-      "url": "https://www.yahoo.com/news/weather-news/articles/storms-disrupt-thanksgiving-flight-delays-230636756.html"
+      "label": "Stateline: November jobs report",
+      "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
     },
     {
-      "label": "Axios: Huang agrees to face Congress",
-      "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+      "label": "AP (via AJC): Trump signs permitting bill",
+      "url": "https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
     },
     {
-      "label": "FOX 5 DC: Congress returns",
-      "url": "https://www.fox5dc.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings"
+      "label": "Gray DC (via KPTV): Trump on the Iran war",
+      "url": "https://www.kptv.com/2026/12/01/trump-says-he-is-willing-wait-out-iran-war-not-seeking-agreement/"
     }
   ]
 }
