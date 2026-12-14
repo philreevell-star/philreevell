@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-14T12:51:37Z",
+  "phase": "post-election",
+  "ballot_label": "House result",
+  "ballot": "Final: Democrats 260, Republicans 175 in the new House, after Republicans won both Louisiana runoffs on Dec. 12, the last races of the 2026 midterms. Gabe Firment beat Democrat Pat Moore in the 5th District (58%–42%) and Blake Miguez beat Democrat Chauna Banks in the 6th (56%–44%), with more than 95% counted (AP via Roll Call, Dec. 12). Democrats take control on Jan. 3 with the largest House majority for any party since 1990 (ABC News, Dec. 13)",
+  "ballot_short": "Final: Dem 260 · GOP 175",
+  "senate_label": "Senate",
+  "senate": "Democrats will hold 56 seats to Republicans' 44 from January. On Dec. 6 Chuck Schumer, re-elected Democratic leader the week before, said he will not seek re-election in 2028 (NPR via OPB, Dec. 6); on Dec. 8 Rep. Alexandria Ocasio-Cortez announced she will run for his New York seat rather than for president (AP via PBS NewsHour, Dec. 8)",
+  "approval_label": "Trump approval (polls)",
+  "approval": "35% approve, 57% disapprove among voters in Emerson College's Dec. 6–7 poll; the Economist/YouGov poll of Dec. 4–7 also had 35% approving among adult citizens (YouGov). The New York Times average stood at 36% approve, 60% disapprove on Dec. 11, and RealClearPolling's at 38.2% approve, 58.6% disapprove for surveys to Dec. 9 (both via Newsweek, Dec. 12)",
+  "approval_short": "35% · Emerson, Economist/YouGov",
+  "gop_2028": "Vance, Rubio",
+  "dem_2028": "Harris, Newsom, Buttigieg, Beshear, Khanna",
+  "ledger_source": "House runoffs via AP/Roll Call (Dec. 12) and ABC News (Dec. 13), Schumer via NPR/OPB (Dec. 6), Ocasio-Cortez via AP/PBS (Dec. 8), Economist/YouGov (Dec. 4–7), Emerson (Dec. 6–7), New York Times and RealClearPolling averages via Newsweek (Dec. 12)",
+  "headlines": [
+    {
+      "outlet": "Roll Call",
+      "headline": "Republicans win Louisiana runoffs in final House races of 2026",
+      "short": "Republicans win both Louisiana runoffs; the new House will be 260–175.",
+      "summary": "Republicans Gabe Firment (5th District, 58%–42% over state Rep. Pat Moore) and Blake Miguez (6th District, 56%–44% over Chauna Banks) won the Dec. 12 runoffs, per AP with more than 95% counted. They were the last unresolved House races, leaving Democrats with 260 seats to 175 — their biggest majority since 1990. Incoming NRCC chair Brian Jack called the wins \"the first steps toward a Republican majority\".",
+      "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+    },
+    {
+      "outlet": "PBS NewsHour (AP)",
+      "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+      "short": "Ocasio-Cortez will run for Schumer's Senate seat, not the White House.",
+      "summary": "Two days after Chuck Schumer, 76, said he will retire at the end of 2028, Rep. Alexandria Ocasio-Cortez said on Dec. 8 she will run for his New York seat rather than for president. Bernie Sanders said she \"will make a wonderful senator\" and Mayor Zohran Mamdani backed her; the Progressive Change Campaign Committee said she \"should reconsider\". Her decision leaves the progressive lane in the 2028 presidential race open.",
+      "url": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer"
+    },
+    {
+      "outlet": "Yahoo News",
+      "headline": "Government shutdown live updates: Trump signs funding bill, setting up next fight in March",
+      "short": "Shutdown averted: Trump signs stopgap to March 19 with no Iran war limits.",
+      "summary": "The House passed the stopgap 344–74 on Dec. 10 and the Senate 82–14 late on Dec. 11, hours before the deadline; Trump signed it on Dec. 12. It funds most agencies to March 19, when Democrats will control both chambers. Some Democrats, including Sen. Tim Kaine, voted no because it set no limits on the Iran war; party leaders say they will fight for limits in the defense bill instead.",
+      "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+    },
+    {
+      "outlet": "Stars and Stripes",
+      "headline": "House passes war powers resolution",
+      "short": "House votes 213–208 to direct an end to US hostilities with Iran.",
+      "summary": "On Dec. 10 the House passed Rep. Thomas Massie's resolution directing the president to withdraw U.S. forces from hostilities with Iran unless Congress authorises them, with four Republicans — Massie, Nancy Mace, Warren Davidson and Brian Fitzpatrick — joining Democrats. It is unclear whether the Senate, which rejected the previous House-passed resolution in November, will take it up. Trump said \"Iran can never have a Nuclear Weapon.\"",
+      "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+    },
+    {
+      "outlet": "Newsweek (via Yahoo News)",
+      "headline": "Epstein files update: Everything Trump has said as signature deadline looms",
+      "short": "Trump has until Dec. 16 to act on the second Epstein files bill.",
+      "summary": "The Epstein Files Transparency Act II reached Trump's desk on Dec. 4 after passing the House 419–4 and the Senate by unanimous consent. Dec. 16 is the last day for him to sign or veto; if he does nothing it becomes law on Dec. 17. On Dec. 10 he said \"We're looking at it\" and that he would decide whether it is \"worthy\" of signing (Newsweek, Dec. 11).",
+      "url": "https://www.yahoo.com/news/politics/articles/epstein-files-everything-trump-said-162538160.html"
+    }
+  ],
+  "podcasts": [
+    {
+      "show": "The Daily (New York Times)",
+      "summary": "\"From Schumer to A.O.C.: The Democrats' Generational Shift\" (Dec 10) — Michael Barbaro talks to Times reporters Shane Goldmacher, Michael Gold and Reid J. Epstein about how Schumer's retirement and Ocasio-Cortez's Senate bid reshape the 2028 race.",
+      "url": "https://podcasts.apple.com/us/podcast/from-schumer-to-a-o-c-the-democrats-generational-shift/id1200361736?i=1000806756548"
+    },
+    {
+      "show": "The Rest Is Politics: US",
+      "summary": "\"Netanyahu and Trump's Legacy: Has Israel Lost America?\" (Dec 7) — Katty Kay and Anthony Scaramucci on shifting American views of Israel, whether Netanyahu's exit would make new strikes on Iran less likely, and whether Ocasio-Cortez would go for Schumer's seat or the presidency.",
+      "url": "https://podcasts.apple.com/us/podcast/netanyahu-and-trumps-legacy-has-israel-lost-america/id1743030473?i=1000806213804"
+    },
+    {
+      "show": "Checks and Balance (The Economist)",
+      "summary": "\"The next chapter in the Middle East\" (Dec 11) — the panel asks why American public support for involvement in the Middle East has cooled, looking at views of the Iran war, Israel and the reconstruction of Gaza.",
+      "url": "https://shows.acast.com/checksandbalance/episodes/the-next-chapter-in-the-middle-east"
+    }
+  ],
+  "wildcard": "The last-minute vote to avert a shutdown was held up for hours on Dec. 11 by Sen. Rick Scott, who wanted action on his daylight saving time bill; he let it go after Trump urged the Senate not to let the clocks stall the funding (Yahoo News, Dec. 12).",
+  "week_photo": {
+    "src": "photos/2026-11-11-veterans-day-arlington.jpg",
+    "alt": "President Trump stands beside a red, white and blue wreath, with colour guards and flags behind him, at the Veterans Day ceremony at Arlington National Cemetery on November 11, 2026.",
+    "caption": "Trump at the Veterans Day ceremony, Arlington National Cemetery, Nov 11 — Official White House Photo",
+    "long_caption": "President Trump at the Veterans Day ceremony at Arlington National Cemetery, November 11, 2026 — Official White House Photo by Andrea Hanks, United States Government Work",
+    "link": "https://www.flickr.com/photos/whitehouse/55647772312",
+    "position": "35% 30%"
+  },
+  "context": "The Federal Reserve raised its key rate by a quarter-point to about 4.1% on Dec. 9 and signalled more hikes in 2027 as core inflation reached a three-year high of 3.3%; Trump, who has pressed chair Kevin Warsh for cuts, said the Fed should lower rates instead. On Dec. 5 the Army executed former Maj. Nidal Hasan by firing squad at Fort Hood, where he killed 13 people in 2009 — the first U.S. military execution since 1961, after a plan to livestream it was dropped. The Iran war continues to shape Washington: the House voted again to end U.S. hostilities on Dec. 10, while Congress kept the government open without war limits.",
+  "context_sources": [
+    {
+      "label": "AP (via WFSB): Fed raises rates",
+      "url": "https://www.wfsb.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/?outputType=amp"
+    },
+    {
+      "label": "AP (via OPB): Nidal Hasan executed at Fort Hood",
+      "url": "https://www.opb.org/article/2026/12/05/nidal-hasan-fort-hood-execution/"
+    },
+    {
+      "label": "Stars and Stripes: House war powers vote",
+      "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+    }
+  ]
+}

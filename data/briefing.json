@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-07T12:49:15Z",
+  "generated_at": "2026-12-14T12:51:37Z",
   "phase": "post-election",
   "ballot_label": "House result",
-  "ballot": "Democrats have 260 seats after the AP called Minnesota's 1st District for Jake Johnson on Dec. 3, following a hand recount that left him 317 votes ahead of Rep. Brad Finstad; the state canvassing board meets Dec. 8 to certify. The last two races, Louisiana's 5th and 6th, go to Dec. 12 runoffs in open seats Trump carried by about 30 points in 2024 (AP via ABC News, Dec. 3; NBC, Dec. 4)",
-  "ballot_short": "Dem 260 · 2 runoffs Dec 12",
+  "ballot": "Final: Democrats 260, Republicans 175 in the new House, after Republicans won both Louisiana runoffs on Dec. 12, the last races of the 2026 midterms. Gabe Firment beat Democrat Pat Moore in the 5th District (58%–42%) and Blake Miguez beat Democrat Chauna Banks in the 6th (56%–44%), with more than 95% counted (AP via Roll Call, Dec. 12). Democrats take control on Jan. 3 with the largest House majority for any party since 1990 (ABC News, Dec. 13)",
+  "ballot_short": "Final: Dem 260 · GOP 175",
   "senate_label": "Senate",
-  "senate": "Democrats will hold 56 seats to Republicans' 44 from January, after Alaska certified Mary Peltola's win on Nov. 23 and Sen. Dan Sullivan conceded on Nov. 24 (Newsweek, Nov. 24–25). On Dec. 1 Senate Democrats re-elected Chuck Schumer as their leader over Chris Van Hollen, 38–12 according to three people familiar with the secret ballot (NBC New York, Dec. 1)",
+  "senate": "Democrats will hold 56 seats to Republicans' 44 from January. On Dec. 6 Chuck Schumer, re-elected Democratic leader the week before, said he will not seek re-election in 2028 (NPR via OPB, Dec. 6); on Dec. 8 Rep. Alexandria Ocasio-Cortez announced she will run for his New York seat rather than for president (AP via PBS NewsHour, Dec. 8)",
   "approval_label": "Trump approval (polls)",
-  "approval": "37% approve, 60% disapprove among adults in the Economist/YouGov poll of Nov. 27–30 (via Newsweek, Dec. 1); Morning Consult had 41% approve, 57% disapprove among registered voters. The Silver Bulletin average stood at 36% approve, 61% disapprove on Dec. 4, and the RealClearPolitics average at 38.1% approve, 59.5% disapprove on Dec. 1 (via Newsweek)",
-  "approval_short": "37% · Economist/YouGov",
+  "approval": "35% approve, 57% disapprove among voters in Emerson College's Dec. 6–7 poll; the Economist/YouGov poll of Dec. 4–7 also had 35% approving among adult citizens (YouGov). The New York Times average stood at 36% approve, 60% disapprove on Dec. 11, and RealClearPolling's at 38.2% approve, 58.6% disapprove for surveys to Dec. 9 (both via Newsweek, Dec. 12)",
+  "approval_short": "35% · Emerson, Economist/YouGov",
   "gop_2028": "Vance, Rubio",
-  "dem_2028": "Harris, Newsom, AOC, Buttigieg, Beshear",
-  "ledger_source": "House count via AP/ABC News (Dec. 3) and NBC (Dec. 4), Alaska via Newsweek (Nov. 24–25), Senate leadership vote via NBC New York (Dec. 1), Economist/YouGov (Nov. 27–30) and RealClearPolitics via Newsweek (Dec. 1), Silver Bulletin (Dec. 4)",
+  "dem_2028": "Harris, Newsom, Buttigieg, Beshear, Khanna",
+  "ledger_source": "House runoffs via AP/Roll Call (Dec. 12) and ABC News (Dec. 13), Schumer via NPR/OPB (Dec. 6), Ocasio-Cortez via AP/PBS (Dec. 8), Economist/YouGov (Dec. 4–7), Emerson (Dec. 6–7), New York Times and RealClearPolling averages via Newsweek (Dec. 12)",
   "headlines": [
     {
-      "outlet": "ABC News (AP)",
-      "headline": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
-      "short": "Recount confirms Democrat Jake Johnson in Minnesota, taking Democrats to 260 House seats.",
-      "summary": "The AP called Minnesota's 1st District for Jake Johnson on Dec. 3 after a three-day hand recount that left him 317 votes ahead of Republican Rep. Brad Finstad out of about 325,000 cast. It was the last uncalled House race from Nov. 3, giving Democrats 260 seats; the state canvassing board meets Dec. 8 to certify, and two Louisiana runoffs follow on Dec. 12.",
-      "url": "https://abcnews.com/US/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652832"
+      "outlet": "Roll Call",
+      "headline": "Republicans win Louisiana runoffs in final House races of 2026",
+      "short": "Republicans win both Louisiana runoffs; the new House will be 260–175.",
+      "summary": "Republicans Gabe Firment (5th District, 58%–42% over state Rep. Pat Moore) and Blake Miguez (6th District, 56%–44% over Chauna Banks) won the Dec. 12 runoffs, per AP with more than 95% counted. They were the last unresolved House races, leaving Democrats with 260 seats to 175 — their biggest majority since 1990. Incoming NRCC chair Brian Jack called the wins \"the first steps toward a Republican majority\".",
+      "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
     },
     {
-      "outlet": "NBC New York",
-      "headline": "Schumer reelected as Democratic leader, defeating Van Hollen",
-      "short": "Schumer beats Van Hollen 38–12 to stay Senate Democratic leader.",
-      "summary": "In the first contested race for the post in three decades, Senate Democrats re-elected Chuck Schumer by secret ballot on Dec. 1, 38–12 over Chris Van Hollen according to three people familiar with the count. Schumer called for unity and outlined a 100-day plan on health care and tariffs; Van Hollen said the contest was a chance to talk about \"changes going forward\". President Trump said Schumer \"deserves it\".",
-      "url": "https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/"
-    },
-    {
-      "outlet": "AP (via WSOC-TV)",
-      "headline": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-      "short": "Senators of both parties grill Nvidia's Jensen Huang over China ties.",
-      "summary": "Senators from both parties questioned Huang for more than three hours at the Senate Banking Committee on Dec. 3 over his judgment and his relationship with Alice Huang, a businesswoman suspected of spying for China. Republican Sen. Pete Ricketts told him, \"I don't believe a single word that you say.\" The committee voted, with no one opposed, to subpoena Commerce Secretary Howard Lutnick if he does not appear on Dec. 17.",
-      "url": "https://www.wsoctv.com/news/business/takeaways-combative/DKDFVRUJQM6KPIW7SJFEOEGTQM/"
-    },
-    {
-      "outlet": "ABC News",
-      "headline": "Senate passes 2nd Epstein files transparency bill, sends it to Trump",
-      "short": "Congress passes a second Epstein files bill; Trump undecided.",
-      "summary": "The House passed the Epstein Files Transparency Act II 419–4 on Dec. 1 and the Senate cleared it by unanimous consent a day later. It would let state attorneys general, survivors and members of Congress sue the attorney general over records withheld or redacted. The White House said it would review the bill; on Dec. 4 Trump said it had not reached him and he had not decided whether to sign (Spectrum News).",
-      "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+      "outlet": "PBS NewsHour (AP)",
+      "headline": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+      "short": "Ocasio-Cortez will run for Schumer's Senate seat, not the White House.",
+      "summary": "Two days after Chuck Schumer, 76, said he will retire at the end of 2028, Rep. Alexandria Ocasio-Cortez said on Dec. 8 she will run for his New York seat rather than for president. Bernie Sanders said she \"will make a wonderful senator\" and Mayor Zohran Mamdani backed her; the Progressive Change Campaign Committee said she \"should reconsider\". Her decision leaves the progressive lane in the 2028 presidential race open.",
+      "url": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer"
     },
     {
       "outlet": "Yahoo News",
-      "headline": "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding",
-      "short": "Congress has until Dec. 11 to settle an Iran war funding fight and avoid a shutdown.",
-      "summary": "Funding runs out on Dec. 11. Some Democrats, led by Sen. Chris Van Hollen, want to oppose any bill that funds the Iran war, while others warn a shutdown would not end it. The main compromise, from Sens. Duckworth, Kaine and Merkley, would bar offensive action against Iran without congressional approval but allow defensive operations. Republicans want more defense money, and Trump could veto limits on his war powers (updated Dec. 4).",
-      "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
+      "headline": "Government shutdown live updates: Trump signs funding bill, setting up next fight in March",
+      "short": "Shutdown averted: Trump signs stopgap to March 19 with no Iran war limits.",
+      "summary": "The House passed the stopgap 344–74 on Dec. 10 and the Senate 82–14 late on Dec. 11, hours before the deadline; Trump signed it on Dec. 12. It funds most agencies to March 19, when Democrats will control both chambers. Some Democrats, including Sen. Tim Kaine, voted no because it set no limits on the Iran war; party leaders say they will fight for limits in the defense bill instead.",
+      "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+    },
+    {
+      "outlet": "Stars and Stripes",
+      "headline": "House passes war powers resolution",
+      "short": "House votes 213–208 to direct an end to US hostilities with Iran.",
+      "summary": "On Dec. 10 the House passed Rep. Thomas Massie's resolution directing the president to withdraw U.S. forces from hostilities with Iran unless Congress authorises them, with four Republicans — Massie, Nancy Mace, Warren Davidson and Brian Fitzpatrick — joining Democrats. It is unclear whether the Senate, which rejected the previous House-passed resolution in November, will take it up. Trump said \"Iran can never have a Nuclear Weapon.\"",
+      "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+    },
+    {
+      "outlet": "Newsweek (via Yahoo News)",
+      "headline": "Epstein files update: Everything Trump has said as signature deadline looms",
+      "short": "Trump has until Dec. 16 to act on the second Epstein files bill.",
+      "summary": "The Epstein Files Transparency Act II reached Trump's desk on Dec. 4 after passing the House 419–4 and the Senate by unanimous consent. Dec. 16 is the last day for him to sign or veto; if he does nothing it becomes law on Dec. 17. On Dec. 10 he said \"We're looking at it\" and that he would decide whether it is \"worthy\" of signing (Newsweek, Dec. 11).",
+      "url": "https://www.yahoo.com/news/politics/articles/epstein-files-everything-trump-said-162538160.html"
     }
   ],
   "podcasts": [
     {
       "show": "The Daily (New York Times)",
-      "summary": "\"The Public Interrogation of Jensen Huang\" (Dec 4) — a Times reporter who was in the room describes the Senate's pointed questioning of the Nvidia CEO about his personal conduct and possible national security risks.",
-      "url": "https://www.iheart.com/podcast/326-the-daily-28076606/episode/the-public-interrogation-of-jensen-huang-351458830/"
+      "summary": "\"From Schumer to A.O.C.: The Democrats' Generational Shift\" (Dec 10) — Michael Barbaro talks to Times reporters Shane Goldmacher, Michael Gold and Reid J. Epstein about how Schumer's retirement and Ocasio-Cortez's Senate bid reshape the 2028 race.",
+      "url": "https://podcasts.apple.com/us/podcast/from-schumer-to-a-o-c-the-democrats-generational-shift/id1200361736?i=1000806756548"
     },
     {
       "show": "The Rest Is Politics: US",
-      "summary": "\"The Epstein Files: The End of Trump's Cover Up?\" (Dec 3) — Katty Kay and Anthony Scaramucci ask whether the Epstein Files Transparency Act 2.0 will deliver justice for survivors, whether Trump will sign it, and whether Nvidia is better off without Jensen Huang.",
-      "url": "https://podcasts.apple.com/us/podcast/the-epstein-files-the-end-of-trumps-cover-up/id1743030473?i=1000805503357"
+      "summary": "\"Netanyahu and Trump's Legacy: Has Israel Lost America?\" (Dec 7) — Katty Kay and Anthony Scaramucci on shifting American views of Israel, whether Netanyahu's exit would make new strikes on Iran less likely, and whether Ocasio-Cortez would go for Schumer's seat or the presidency.",
+      "url": "https://podcasts.apple.com/us/podcast/netanyahu-and-trumps-legacy-has-israel-lost-america/id1743030473?i=1000806213804"
     },
     {
       "show": "Checks and Balance (The Economist)",
-      "summary": "\"Can Congress get its act together?\" (Dec 4) — after the lame-duck Congress passed permitting reform, which Trump signed, the panel asks whether Washington is seeing glimpses of bipartisanship, with Jensen Huang and a possible shutdown also on the agenda. Subscribers only.",
-      "url": "https://podcasts.apple.com/na/podcast/can-congress-get-its-act-together/id1494037881?i=1000805730445"
+      "summary": "\"The next chapter in the Middle East\" (Dec 11) — the panel asks why American public support for involvement in the Middle East has cooled, looking at views of the Iran war, Israel and the reconstruction of Gaza.",
+      "url": "https://shows.acast.com/checksandbalance/episodes/the-next-chapter-in-the-middle-east"
     }
   ],
-  "wildcard": "In nearly 12 hours of closed-door House testimony, Nvidia's Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times, according to the committees' count (NPR, Dec. 5).",
+  "wildcard": "The last-minute vote to avert a shutdown was held up for hours on Dec. 11 by Sen. Rick Scott, who wanted action on his daylight saving time bill; he let it go after Trump urged the Senate not to let the clocks stall the funding (Yahoo News, Dec. 12).",
   "week_photo": {
     "src": "photos/2026-11-11-veterans-day-arlington.jpg",
     "alt": "President Trump stands beside a red, white and blue wreath, with colour guards and flags behind him, at the Veterans Day ceremony at Arlington National Cemetery on November 11, 2026.",
@@ -75,19 +75,19 @@
     "link": "https://www.flickr.com/photos/whitehouse/55647772312",
     "position": "35% 30%"
   },
-  "context": "The economy unexpectedly shed about 6,000 jobs in November, the third monthly loss of 2026, though unemployment edged down to 4%; September and October were revised down by a combined 78,000. On Dec. 3 Trump signed a bipartisan overhaul of federal permitting that officials say could unlock $1.5 trillion in energy investment, while the top Democrat on the House Natural Resources Committee warned it rolls back environmental protections. The Iran war is in its tenth month: on Dec. 1 Trump said the U.S. could end it whenever it wanted but was \"not looking really for an agreement\", a stance now at the centre of the Dec. 11 funding fight in Congress.",
+  "context": "The Federal Reserve raised its key rate by a quarter-point to about 4.1% on Dec. 9 and signalled more hikes in 2027 as core inflation reached a three-year high of 3.3%; Trump, who has pressed chair Kevin Warsh for cuts, said the Fed should lower rates instead. On Dec. 5 the Army executed former Maj. Nidal Hasan by firing squad at Fort Hood, where he killed 13 people in 2009 — the first U.S. military execution since 1961, after a plan to livestream it was dropped. The Iran war continues to shape Washington: the House voted again to end U.S. hostilities on Dec. 10, while Congress kept the government open without war limits.",
   "context_sources": [
     {
-      "label": "Stateline: November jobs report",
-      "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
+      "label": "AP (via WFSB): Fed raises rates",
+      "url": "https://www.wfsb.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/?outputType=amp"
     },
     {
-      "label": "AP (via AJC): Trump signs permitting bill",
-      "url": "https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+      "label": "AP (via OPB): Nidal Hasan executed at Fort Hood",
+      "url": "https://www.opb.org/article/2026/12/05/nidal-hasan-fort-hood-execution/"
     },
     {
-      "label": "Gray DC (via KPTV): Trump on the Iran war",
-      "url": "https://www.kptv.com/2026/12/01/trump-says-he-is-willing-wait-out-iran-war-not-seeking-agreement/"
+      "label": "Stars and Stripes: House war powers vote",
+      "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
     }
   ]
 }
