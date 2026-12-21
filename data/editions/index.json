@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "phase": "post-election",
+      "title": "Congress overrides Epstein veto; defense bill stalls over Iran war",
+      "file": "data/editions/2026-12-21.json"
+    },
+    {
       "date": "2026-12-14",
       "phase": "post-election",
       "title": "Final House count 260–175; Ocasio-Cortez to run for Schumer's seat",

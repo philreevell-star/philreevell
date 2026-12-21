@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-21T12:54:06Z",
+  "phase": "post-election",
+  "ballot_label": "House result",
+  "ballot": "Final: Democrats 260, Republicans 175. Hakeem Jeffries is set to become speaker when the new Congress begins on Jan. 3 (AP via PBS NewsHour, Dec. 18). On Dec. 20 Trump said a report on election fraud and foreign interference had been submitted on time but is classified for now; he gave no details of its contents (Reuters via Yahoo News, Dec. 20)",
+  "ballot_short": "Final: Dem 260 · GOP 175",
+  "senate_label": "Senate",
+  "senate": "Democrats will hold 56 seats, including independents who caucus with them, to Republicans' 44 from Jan. 3 (Congress Countdown, Dec. 14). On Dec. 18 Chuck Schumer said popular \"down-payment bills\", such as restoring Obamacare tax credits and raising the minimum wage, would go straight to the Senate floor without committee review (CQ-Roll Call via News Tribune, Dec. 20)",
+  "approval_label": "Trump approval (polls)",
+  "approval": "38% approve, 62% disapprove among registered voters in the Fox News poll of Dec. 11–14; Quinnipiac's Dec. 10–14 poll had 37% approving and 57% disapproving (both via RealClearPolling). AP-NORC, released Dec. 14, had 30% approving and 69% disapproving, while Rasmussen Reports had 44% and 54% among likely voters (Dec. 13–17). Averages: RealClearPolling 37.6% approve, 60.4% disapprove for surveys to Dec. 17; Silver Bulletin 36.9% and 59.9% (Dec. 17, via Palm Beach Post)",
+  "approval_short": "38% · Fox News, Dec 11–14",
+  "gop_2028": "Vance, Rubio",
+  "dem_2028": "Harris, Newsom, Buttigieg, Beshear, Khanna",
+  "ledger_source": "House via AP/PBS (Dec. 18), election report via Reuters/Yahoo News (Dec. 20), Senate via Congress Countdown (Dec. 14) and CQ-Roll Call/News Tribune (Dec. 20), individual polls and average via RealClearPolling (to Dec. 17), AP-NORC via USA Today Network/Yahoo News (Dec. 17), Silver Bulletin via Palm Beach Post/Yahoo News (Dec. 18)",
+  "headlines": [
+    {
+      "outlet": "ABC News",
+      "headline": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+      "short": "Congress overrides Trump's veto of the second Epstein files bill.",
+      "summary": "The House voted 415–5 and the Senate 98–1 to enact the bill over Trump's veto. It lets state attorneys general and victims sue the Justice Department to compel release of more files. Trump said it failed to protect witnesses and would violate victims' privacy; Speaker Mike Johnson voted to override but called it \"a bad bill that sets a bad precedent\". Attorney General Todd Blanche said the department will contest parts of the law in court (Dec. 17).",
+      "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    },
+    {
+      "outlet": "CBS News",
+      "headline": "Senate approves spy authority while defense bill falls short in final sprint",
+      "short": "Annual defense bill stalls in the Senate over limits on the Iran war.",
+      "summary": "The annual defense policy bill failed to advance, 56–42, early on Dec. 20, four votes short of the 60 needed, after a dispute over restricting money for offensive operations in Iran. Local station WGME reports it is the first time in 65 years Congress will end a year without passing one. Senators did extend the Section 702 surveillance power to June 17, 2027, by 73–25. Republican John Kennedy called the defense vote \"a deep disappointment\"; Bernie Sanders objected to raising military spending by 30%.",
+      "url": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war"
+    },
+    {
+      "outlet": "CBS News (via News On 6)",
+      "headline": "Republicans at Turning Point USA's AmericaFest divided on Vance as he lays groundwork for possible presidential run",
+      "short": "Young conservatives split on Vance; Rubio reported to be leaning against 2028.",
+      "summary": "Vice President JD Vance spoke at AmericaFest in Phoenix on Dec. 19, a day after his name \"drew boos from a large minority of the crowd\" when a speaker asked about 2028 favourites. He says he will decide next year whether to run. Bloomberg reported on Dec. 18 that Secretary of State Marco Rubio is leaning against running, though he has made no final decision (confirmed via NJ.com and Forbes); the State Department called such reports \"baseless speculation\".",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/republicans-turning-point-usa-americafest"
+    },
+    {
+      "outlet": "PBS NewsHour (AP)",
+      "headline": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+      "short": "Jeffries sets out the House Democrats' 15-point agenda for January.",
+      "summary": "Hakeem Jeffries gave House Democrats a 15-point plan on Dec. 18. It includes capping insulin at $35, raising the minimum wage, reversing Republican cuts to food aid, restoring Affordable Care Act tax credits and banning stock trading. Trump can veto what reaches him, so AP says he and Republicans must decide whether to work with the new majority or fight it.",
+      "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress"
+    },
+    {
+      "outlet": "ABC News",
+      "headline": "Supreme Court will hear Trump administration's appeal of $83 million E. Jean Carroll defamation suit",
+      "short": "Supreme Court to hear the appeal over Trump's $83 million Carroll judgment.",
+      "summary": "The justices agreed on Dec. 16 to decide whether the federal government can take Trump's place as defendant in the case, in which a 2024 jury awarded E. Jean Carroll $83.3 million. An appeals court had ruled the government's attempt came too late. Carroll's lawyers say Trump should have raised presidential immunity at the start. Arguments are expected in the spring, with a decision by the end of June 2027.",
+      "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069"
+    }
+  ],
+  "podcasts": [
+    {
+      "show": "The Global Story (BBC World Service)",
+      "summary": "\"Can Israel's new PM win over Trump – and America?\" (Dec 21) — Asma Khalid talks to NPR's Daniel Estrin in Tel Aviv about Gadi Eisenkot's first meeting with Trump, in Florida, with Iran and Gaza expected on the agenda.",
+      "url": "https://podcasts.apple.com/ba/podcast/can-israels-new-pm-win-over-trump-and-america/id1715473158?i=1000808652368"
+    },
+    {
+      "show": "The Daily (New York Times)",
+      "summary": "\"Defiance and Blame: The Commerce Secretary Goes Before Congress\" (Dec 18) — White House correspondent Maggie Haberman on Howard Lutnick's Senate testimony about Nvidia chips smuggled to China, in which he denied responsibility and blamed other officials.",
+      "url": "https://podcasts.apple.com/us/podcast/defiance-and-blame-the-commerce-secretary-goes/id1200361736?i=1000808203360"
+    },
+    {
+      "show": "The Rest Is Politics: US",
+      "summary": "\"The Epstein Files Might Have Finally Ruined Trump\" (Dec 18) — Katty Kay and Anthony Scaramucci ask why Trump vetoed the Epstein bill, whether the override shows he is losing his grip on Republicans, and how Lutnick fared in the Senate.",
+      "url": "https://podcasts.apple.com/us/podcast/the-epstein-files-might-have-finally-ruined-trump/id1743030473?i=1000808205525"
+    }
+  ],
+  "wildcard": "Among the bills listed for the House's last voting day of this Congress, Dec. 21: the DEATH BETS Act, barring prediction markets from taking bets on deaths, assassinations and war, and the Baby Changing on Board Act, requiring Amtrak to fit baby changing tables on its trains (Punchbowl News, Dec. 21).",
+  "week_photo": {
+    "src": "photos/2026-11-11-veterans-day-arlington.jpg",
+    "alt": "President Trump stands beside a red, white and blue wreath, with colour guards and flags behind him, at the Veterans Day ceremony at Arlington National Cemetery on November 11, 2026.",
+    "caption": "Trump at the Veterans Day ceremony, Arlington National Cemetery, Nov 11 — Official White House Photo",
+    "long_caption": "President Trump at the Veterans Day ceremony at Arlington National Cemetery, November 11, 2026 — Official White House Photo by Andrea Hanks, United States Government Work",
+    "link": "https://www.flickr.com/photos/whitehouse/55647772312",
+    "position": "35% 30%"
+  },
+  "context": "Trump hosted the G20 summit at his Doral resort near Miami on Dec. 14–15, closing it with a \"Doral Declaration\" that Brazil declined to endorse; critics raised ethics concerns about the venue, while the White House said the event was run at cost. Commerce Secretary Howard Lutnick told senators on Dec. 17 that Nvidia chips are being smuggled to China and blamed cabinet colleagues for enforcement failures, yet technology shares rallied, with the Nasdaq up about 5.5% on the week. The Iran war went on, with 14 vessels reported hit by Iranian forces in under a week and talks stalled. In New York on Dec. 18, Luigi Mangione was sentenced to 35 years and five months on federal charges over the 2024 killing of UnitedHealthcare chief Brian Thompson.",
+  "context_sources": [
+    {
+      "label": "CBS News Miami: G20 summit",
+      "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
+    },
+    {
+      "label": "The Hill (via Yahoo News): G20 ethics questions",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-faces-ethics-questions-world-110048839.html"
+    },
+    {
+      "label": "ABC News: Lutnick testimony",
+      "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
+    },
+    {
+      "label": "Yahoo Finance: markets, Dec. 18",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
+      "label": "Washington Post (via Political Wire): Iran attacks",
+      "url": "https://politicalwire.com/2026/12/19/iran-escalates-attacks/"
+    },
+    {
+      "label": "PBS NewsHour: Mangione sentenced",
+      "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo"
+    }
+  ]
+}
