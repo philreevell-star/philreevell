@@ -1610,6 +1610,31 @@ footer {
   content: " ▾";
   font-size: 0.5rem;
 }
+
+/* ── CONSULTANCY ── */
+.consult-band { scroll-margin-top:56px; background:#f5f0e8; padding:88px 0; border-top:1px solid var(--rule); }
+.consult-inner { max-width:1160px; margin:0 auto; padding:0 48px; }
+.consult-head { max-width:760px; margin-bottom:48px; }
+.consult-eyebrow { font-family:var(--sans); font-size:0.62rem; letter-spacing:0.4em; text-transform:uppercase; color:#8a5a12; font-weight:600; margin-bottom:16px; }
+.consult-head h2 { font-family:var(--display); font-size:2.4rem; font-weight:700; color:var(--ocean); line-height:1.12; margin-bottom:14px; }
+.consult-head h2 em { display:block; font-style:italic; font-weight:400; color:#8a5a12; font-size:0.7em; margin-top:6px; }
+.consult-head p { font-family:var(--serif); font-size:1.05rem; line-height:1.78; color:#3a2f1c; }
+.consult-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-bottom:56px; }
+.consult-card { background:var(--ocean); color:var(--parch-dim); padding:28px 24px 30px; border-top:3px solid var(--gilt); }
+.consult-card .num { font-family:var(--sans); font-size:0.62rem; letter-spacing:0.3em; color:var(--gilt); font-weight:600; margin-bottom:12px; }
+.consult-card h3 { font-family:var(--display); font-size:1.15rem; color:var(--white); line-height:1.25; margin-bottom:12px; }
+.consult-card p { font-family:var(--serif); font-size:0.93rem; line-height:1.65; }
+.consult-cols { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; padding-top:40px; border-top:1px solid rgba(138,90,18,0.3); }
+.consult-cols h4 { font-family:var(--sans); font-size:0.66rem; letter-spacing:0.3em; text-transform:uppercase; color:#8a5a12; font-weight:600; margin-bottom:14px; }
+.consult-cols ul { list-style:none; }
+.consult-cols li { font-family:var(--serif); font-size:1rem; line-height:1.6; color:#3a2f1c; padding:9px 0; border-bottom:1px solid rgba(26,18,8,0.1); }
+.consult-cols p { font-family:var(--serif); font-size:1rem; line-height:1.75; color:#3a2f1c; margin-bottom:14px; }
+.consult-proof { margin-top:44px; padding:26px 30px; border-left:3px solid var(--gilt); background:rgba(198,144,48,0.1); font-family:var(--serif); font-size:1rem; line-height:1.7; color:#3a2f1c; }
+.consult-proof strong { font-family:var(--display); color:var(--ocean); }
+.consult-cta { margin-top:40px; display:flex; flex-wrap:wrap; align-items:center; gap:20px; }
+.consult-cta span { font-family:var(--serif); font-style:italic; color:#3a2f1c; }
+@media (max-width:1000px){ .consult-grid{grid-template-columns:1fr 1fr;} }
+@media (max-width:700px){ .consult-inner{padding:0 24px;} .consult-grid{grid-template-columns:1fr;} .consult-cols{grid-template-columns:1fr; gap:36px;} .consult-head h2{font-size:1.9rem;} }
 </style>
 </head>
 <body>
@@ -1628,6 +1653,7 @@ footer {
     <li><a href="https://cookinthepacific.com/map.html" target="_blank">Maps</a></li>
     <li><a href="#america">America</a></li>
     <li><a href="#landscapes">Landscapes</a></li>
+    <li><a href="#consultancy">Consultancy</a></li>
     
     <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -1923,6 +1949,69 @@ footer {
 </div>
 
 
+<!-- Consultancy -->
+<section class="consult-band" id="consultancy">
+  <div class="consult-inner">
+    <div class="consult-head fade-in">
+      <div class="consult-eyebrow">Consultancy</div>
+      <h2>Podcast &amp; documentary consultancy<em>From first idea to finished programme</em></h2>
+      <p>I’ve produced long-form audio documentaries and podcasts for the BBC and independently. I now help individuals, newsrooms, universities and organisations find the story worth telling, give it a shape, and make it well. The approach comes from my own work and from the podcast workshops I ran for local media organisations and journalists in Suva, Fiji.</p>
+    </div>
+
+    <div class="consult-grid fade-in">
+      <div class="consult-card">
+        <div class="num">01</div>
+        <h3>Find the idea</h3>
+        <p>Turn a place, a document or a hunch into a podcast idea you can say in one sentence. We test it, sharpen it and find the question that keeps listeners with you.</p>
+      </div>
+      <div class="consult-card">
+        <div class="num">02</div>
+        <h3>Shape the series</h3>
+        <p>Structure and structural devices, the right format, audio or video, how many episodes, and a release plan that makes use of anniversaries and moments.</p>
+      </div>
+      <div class="consult-card">
+        <div class="num">03</div>
+        <h3>Craft and workflow</h3>
+        <p>Interviewing, recording, editing and a workable production routine. We use a planning canvas to turn the idea into a plan you can actually follow.</p>
+      </div>
+      <div class="consult-card">
+        <div class="num">04</div>
+        <h3>Use AI responsibly</h3>
+        <p>Where AI can help with research, development, audio and imagery, and where it shouldn’t. Always clearly labelled, and aligned with published guidelines such as the BBC’s.</p>
+      </div>
+    </div>
+
+    <div class="consult-cols fade-in">
+      <div>
+        <h4>Who it’s for</h4>
+        <ul>
+          <li>Journalists and local media organisations starting out in podcasting</li>
+          <li>Universities and training programmes</li>
+          <li>Museums, heritage and cultural organisations with a story to tell</li>
+          <li>Independent producers with a series in development</li>
+        </ul>
+      </div>
+      <div>
+        <h4>How we can work together</h4>
+        <ul>
+          <li><strong>Talks and workshops</strong> — live or online, for groups of any size</li>
+          <li><strong>Development sessions</strong> — one-to-one or team sessions on an idea in progress</li>
+          <li><strong>Project review</strong> — listening to a pilot or script and giving frank, practical notes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="consult-proof fade-in">
+      <strong>Why Make A Podcast In Fiji.</strong> A talk on devising a podcast idea from four lines in Captain Cook’s journal, and on the practical craft of making one, presented to Stirling University in October 2026. It draws on <a href="https://cookinthepacific.com/" style="color:#8a5a12;">Cook in the Pacific</a>, the series I developed while working in Suva.
+    </div>
+
+    <div class="consult-cta fade-in">
+      <a href="mailto:phil@philreevell.com?subject=Consultancy%20enquiry" class="btn-primary">Start a conversation</a>
+      <span>Tell me what you’re working on and I’ll come back with a plan.</span>
+    </div>
+  </div>
+</section>
+
 <!-- Commentary / Blog -->
 <div class="commentary-section" id="writing">
   <div class="commentary-inner">
@@ -1985,6 +2074,7 @@ footer {
     <ul class="footer-links">
       <li><a href="#america">America</a></li>
       <li><a href="#landscapes">Landscapes of the Mind</a></li>
+      <li><a href="#consultancy">Consultancy</a></li>
     </ul>
   </div>
   <div>
@@ -2007,7 +2097,7 @@ const observer = new IntersectionObserver((entries) => {
 document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
 // Smooth nav highlighting on scroll
-const sections = ['cook','episodes','about','work','writing'];
+const sections = ['cook','episodes','about','work','consultancy','writing'];
 window.addEventListener('scroll', () => {
   const scrollPos = window.scrollY + 120;
   sections.forEach(id => {
