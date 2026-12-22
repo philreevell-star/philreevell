@@ -1614,7 +1614,9 @@ footer {
 /* ── CONSULTANCY ── */
 .consult-band { scroll-margin-top:56px; background:#f5f0e8; padding:88px 0; border-top:1px solid var(--rule); }
 .consult-inner { max-width:1160px; margin:0 auto; padding:0 48px; }
-.consult-head { max-width:760px; margin-bottom:48px; }
+.consult-head { display:grid; grid-template-columns:1.2fr 1fr; gap:56px; align-items:center; margin-bottom:48px; }
+.consult-photo img { width:100%; display:block; aspect-ratio:4/3; object-fit:cover; filter:sepia(10%) contrast(1.03); }
+.consult-photo figcaption { font-family:var(--sans); font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase; color:#8a5a12; margin-top:8px; }
 .consult-eyebrow { font-family:var(--sans); font-size:0.62rem; letter-spacing:0.4em; text-transform:uppercase; color:#8a5a12; font-weight:600; margin-bottom:16px; }
 .consult-head h2 { font-family:var(--display); font-size:2.4rem; font-weight:700; color:var(--ocean); line-height:1.12; margin-bottom:14px; }
 .consult-head h2 em { display:block; font-style:italic; font-weight:400; color:#8a5a12; font-size:0.7em; margin-top:6px; }
@@ -1634,6 +1636,7 @@ footer {
 .consult-cta { margin-top:40px; display:flex; flex-wrap:wrap; align-items:center; gap:20px; }
 .consult-cta span { font-family:var(--serif); font-style:italic; color:#3a2f1c; }
 @media (max-width:1000px){ .consult-grid{grid-template-columns:1fr 1fr;} }
+@media (max-width:900px){ .consult-head{grid-template-columns:1fr; gap:28px;} }
 @media (max-width:700px){ .consult-inner{padding:0 24px;} .consult-grid{grid-template-columns:1fr;} .consult-cols{grid-template-columns:1fr; gap:36px;} .consult-head h2{font-size:1.9rem;} }
 </style>
 </head>
@@ -1953,9 +1956,12 @@ footer {
 <section class="consult-band" id="consultancy">
   <div class="consult-inner">
     <div class="consult-head fade-in">
+      <div>
       <div class="consult-eyebrow">Consultancy</div>
       <h2>Consultancy</h2>
       <p>I’ve worked as a broadcasting consultant on local digital terrestrial television (DTT) and on other projects. I’ve also produced long-form audio documentaries and podcasts for the BBC and independently. I help individuals, newsrooms, universities and organisations find the story worth telling, give it a shape, and make it well. My podcast approach comes from my own work and from the workshops I ran for local media organisations and journalists in Suva, Fiji.</p>
+      </div>
+      <figure class="consult-photo"><img src="photos/consultancy-suva-workshop.jpg" alt="A podcasting workshop with local media staff around a table with laptops in Suva, Fiji" loading="lazy"><figcaption>Podcasting workshop, Suva, Fiji, 2026</figcaption></figure>
     </div>
 
     <div class="consult-grid fade-in">
