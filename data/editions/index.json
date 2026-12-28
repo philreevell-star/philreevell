@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "phase": "post-election",
+      "title": "U.S. strikes Cuba; Red Cross HQ sale to Trump library draws fire",
+      "file": "data/editions/2026-12-28.json"
+    },
+    {
       "date": "2026-12-21",
       "phase": "post-election",
       "title": "Congress overrides Epstein veto; defense bill stalls over Iran war",

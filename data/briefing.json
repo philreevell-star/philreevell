@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-21T12:54:06Z",
+  "generated_at": "2026-12-28T12:54:02Z",
   "phase": "post-election",
   "ballot_label": "House result",
-  "ballot": "Final: Democrats 260, Republicans 175. Hakeem Jeffries is set to become speaker when the new Congress begins on Jan. 3 (AP via PBS NewsHour, Dec. 18). On Dec. 20 Trump said a report on election fraud and foreign interference had been submitted on time but is classified for now; he gave no details of its contents (Reuters via Yahoo News, Dec. 20)",
+  "ballot": "Final: Democrats 260, Republicans 175, the party's largest majority since 1990. Hakeem Jeffries is set to become speaker when the new Congress begins on Jan. 3 (NJ.com via Yahoo News, Dec. 26). Colorado Republican Lauren Boebert, who lost in November, resigned her seat with immediate effect on Dec. 21 (CNN via ABC7, Dec. 22)",
   "ballot_short": "Final: Dem 260 · GOP 175",
   "senate_label": "Senate",
-  "senate": "Democrats will hold 56 seats, including independents who caucus with them, to Republicans' 44 from Jan. 3 (Congress Countdown, Dec. 14). On Dec. 18 Chuck Schumer said popular \"down-payment bills\", such as restoring Obamacare tax credits and raising the minimum wage, would go straight to the Senate floor without committee review (CQ-Roll Call via News Tribune, Dec. 20)",
+  "senate": "Democrats, who flipped nine seats, take control on Jan. 3; Chuck Schumer refers to a 56-seat Democratic caucus (NJ.com via Yahoo News, Dec. 26). Schumer has promised a Senate investigation of the planned $25 million sale of the Red Cross headquarters to Trump's presidential library foundation (ABC News, Dec. 22)",
   "approval_label": "Trump approval (polls)",
-  "approval": "38% approve, 62% disapprove among registered voters in the Fox News poll of Dec. 11–14; Quinnipiac's Dec. 10–14 poll had 37% approving and 57% disapproving (both via RealClearPolling). AP-NORC, released Dec. 14, had 30% approving and 69% disapproving, while Rasmussen Reports had 44% and 54% among likely voters (Dec. 13–17). Averages: RealClearPolling 37.6% approve, 60.4% disapprove for surveys to Dec. 17; Silver Bulletin 36.9% and 59.9% (Dec. 17, via Palm Beach Post)",
-  "approval_short": "38% · Fox News, Dec 11–14",
+  "approval": "Economist/YouGov, Dec. 18–21: 33% of adult citizens approve, a net rating of −28 (YouGov); RealClearPolling lists the same survey at 36% approve, 62% disapprove. Morning Consult (listed Dec. 21) had 42% and 56%, and Rasmussen Reports (listed Dec. 24) 40% and 57% among likely voters. In the same YouGov poll, 68% said Trump should seek Congress's authorization before using military force in Cuba. Average: RealClearPolling 37.7% approve, 60.0% disapprove (as shown Dec. 28)",
+  "approval_short": "37.7% · RCP average, Dec 28",
   "gop_2028": "Vance, Rubio",
-  "dem_2028": "Harris, Newsom, Buttigieg, Beshear, Khanna",
-  "ledger_source": "House via AP/PBS (Dec. 18), election report via Reuters/Yahoo News (Dec. 20), Senate via Congress Countdown (Dec. 14) and CQ-Roll Call/News Tribune (Dec. 20), individual polls and average via RealClearPolling (to Dec. 17), AP-NORC via USA Today Network/Yahoo News (Dec. 17), Silver Bulletin via Palm Beach Post/Yahoo News (Dec. 18)",
+  "dem_2028": "Harris, Newsom, Buttigieg, Beshear, Khanna, Pritzker",
+  "ledger_source": "House via NJ.com/Yahoo News (Dec. 26) and CNN/ABC7 (Dec. 22), Senate via NJ.com/Yahoo News (Dec. 26) and ABC News (Dec. 22), Economist/YouGov via YouGov (Dec. 18–21), individual polls and average via RealClearPolling (Dec. 28)",
   "headlines": [
     {
-      "outlet": "ABC News",
-      "headline": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
-      "short": "Congress overrides Trump's veto of the second Epstein files bill.",
-      "summary": "The House voted 415–5 and the Senate 98–1 to enact the bill over Trump's veto. It lets state attorneys general and victims sue the Justice Department to compel release of more files. Trump said it failed to protect witnesses and would violate victims' privacy; Speaker Mike Johnson voted to override but called it \"a bad bill that sets a bad precedent\". Attorney General Todd Blanche said the department will contest parts of the law in court (Dec. 17).",
-      "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
-    },
-    {
       "outlet": "CBS News",
-      "headline": "Senate approves spy authority while defense bill falls short in final sprint",
-      "short": "Annual defense bill stalls in the Senate over limits on the Iran war.",
-      "summary": "The annual defense policy bill failed to advance, 56–42, early on Dec. 20, four votes short of the 60 needed, after a dispute over restricting money for offensive operations in Iran. Local station WGME reports it is the first time in 65 years Congress will end a year without passing one. Senators did extend the Section 702 surveillance power to June 17, 2027, by 73–25. Republican John Kennedy called the defense vote \"a deep disappointment\"; Bernie Sanders objected to raising military spending by 30%.",
-      "url": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war"
-    },
-    {
-      "outlet": "CBS News (via News On 6)",
-      "headline": "Republicans at Turning Point USA's AmericaFest divided on Vance as he lays groundwork for possible presidential run",
-      "short": "Young conservatives split on Vance; Rubio reported to be leaning against 2028.",
-      "summary": "Vice President JD Vance spoke at AmericaFest in Phoenix on Dec. 19, a day after his name \"drew boos from a large minority of the crowd\" when a speaker asked about 2028 favourites. He says he will decide next year whether to run. Bloomberg reported on Dec. 18 that Secretary of State Marco Rubio is leaning against running, though he has made no final decision (confirmed via NJ.com and Forbes); the State Department called such reports \"baseless speculation\".",
-      "url": "https://www.newson6.com/tulsa-oklahoma-news/republicans-turning-point-usa-americafest"
-    },
-    {
-      "outlet": "PBS NewsHour (AP)",
-      "headline": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
-      "short": "Jeffries sets out the House Democrats' 15-point agenda for January.",
-      "summary": "Hakeem Jeffries gave House Democrats a 15-point plan on Dec. 18. It includes capping insulin at $35, raising the minimum wage, reversing Republican cuts to food aid, restoring Affordable Care Act tax credits and banning stock trading. Trump can veto what reaches him, so AP says he and Republicans must decide whether to work with the new majority or fight it.",
-      "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress"
+      "headline": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+      "short": "U.S. jets strike drone sites in Havana; Cuba calls it \"unjustified\".",
+      "summary": "U.S. F-35s struck four warehouse units in Havana that officials said housed Cuban military underwater and aerial drones, from 2 a.m. Eastern on Dec. 28. Trump said 32 guided bombs were dropped with no ground troops involved; officials called the operation limited, with no further strikes planned. Cuban President Miguel Díaz-Canel said one person was injured and called the attack \"limited but completely unjustified\". Hakeem Jeffries had warned against \"a war of aggression\", and Republican Sen. Mike Lee asked why no authorization or declaration of war was sought. AP (via PBS) notes it is the third major U.S. military action this year, after the seizure of Venezuela's Nicolás Maduro and the war with Iran.",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
     },
     {
       "outlet": "ABC News",
-      "headline": "Supreme Court will hear Trump administration's appeal of $83 million E. Jean Carroll defamation suit",
-      "short": "Supreme Court to hear the appeal over Trump's $83 million Carroll judgment.",
-      "summary": "The justices agreed on Dec. 16 to decide whether the federal government can take Trump's place as defendant in the case, in which a 2024 jury awarded E. Jean Carroll $83.3 million. An appeals court had ruled the government's attempt came too late. Carroll's lawyers say Trump should have raised presidential immunity at the start. Arguments are expected in the spring, with a decision by the end of June 2027.",
-      "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069"
+      "headline": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash",
+      "short": "Planned $25M sale of the Red Cross HQ to Trump's library draws objections.",
+      "summary": "The General Services Administration agreed to sell the block holding the American Red Cross headquarters, across from the Ellipse, to the Trump Presidential Library Foundation, led by Eric Trump, subject to 90 days of due diligence. D.C.'s tax office values the property at $111 million; an administration-commissioned appraisal put it at $17.2 million. Trump says the building would expand a cramped White House complex. Red Cross CEO Cliff Holtz said it was not consulted and sees \"no legal basis\" for the sale, citing its congressional charter; the GSA says the deal follows all applicable laws. Jeffries and Schumer called it self-dealing (Dec. 22).",
+      "url": "https://www.goodmorningamerica.com/news/story/trump-administration-agrees-sell-red-cross-buildings-presidents-139114099"
+    },
+    {
+      "outlet": "AP (via Spectrum News)",
+      "headline": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "short": "Judge pauses plan to deport more than 4,400 Somali refugees.",
+      "summary": "U.S. District Judge Myong Joun in Boston granted a stay through Jan. 8 of a plan, based on a determination by Secretary of State Marco Rubio, to deport Somali refugees who do not have permanent residence, more than 4,400 people. Advocates say many lack green cards because the administration stopped processing their applications. The State Department said Somali nationals are \"inherently impossible to screen or vet properly\" because Somalia lacks a central authority to issue reliable identity documents (Dec. 23).",
+      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/federal-judge-halts-trump-administration-s-plan-to-deport-thousands-of-somali-refugees"
+    },
+    {
+      "outlet": "ABC7 Los Angeles",
+      "headline": "Newsom says family, Kamala Harris stand between him and 2028 run for president",
+      "short": "Newsom repeats he won't run in 2028 if Harris does.",
+      "summary": "California Gov. Gavin Newsom, who leaves office on Jan. 4, said his family and whether Kamala Harris runs are what stand between him and a 2028 campaign. He reaffirmed his September pledge not to run if she does, saying she \"earned that right\", and said the two have exchanged texts and voicemails but not sat down together. \"The only thing that will truly settle me is my kids and my wife,\" he said. Harris's spokesperson did not respond before publication (Dec. 23).",
+      "url": "https://abc7.com/story/gavin-newsom-says-family-kamala-harris-stand-between-2028-run-president/20191326/"
+    },
+    {
+      "outlet": "ABC News",
+      "headline": "With AOC out, progressives bet on a race to the top in 2028 presidential field",
+      "short": "With Ocasio-Cortez running for Senate, progressives eye Khanna and Pritzker.",
+      "summary": "After Alexandria Ocasio-Cortez chose a Senate run over a presidential bid, progressive groups are weighing Rep. Ro Khanna, Illinois Gov. JB Pritzker, Michigan Sen.-elect Abdul El-Sayed and labor leaders Shawn Fain and Sara Nelson. El-Sayed says he will serve his full term; Nelson has not ruled out a run. Moderates considering bids include Pete Buttigieg, Elissa Slotkin, Andy Beshear and Rahm Emanuel, and Kamala Harris is also weighing one. Some operatives argue fears of a split progressive vote are overblown because several moderates are expected to run (Dec. 22).",
+      "url": "https://abcnews.com/Politics/aoc-progressives-bet-race-top-2028-presidential-field/story?id=139045262"
     }
   ],
   "podcasts": [
     {
-      "show": "The Global Story (BBC World Service)",
-      "summary": "\"Can Israel's new PM win over Trump – and America?\" (Dec 21) — Asma Khalid talks to NPR's Daniel Estrin in Tel Aviv about Gadi Eisenkot's first meeting with Trump, in Florida, with Iran and Gaza expected on the agenda.",
-      "url": "https://podcasts.apple.com/ba/podcast/can-israels-new-pm-win-over-trump-and-america/id1715473158?i=1000808652368"
-    },
-    {
       "show": "The Daily (New York Times)",
-      "summary": "\"Defiance and Blame: The Commerce Secretary Goes Before Congress\" (Dec 18) — White House correspondent Maggie Haberman on Howard Lutnick's Senate testimony about Nvidia chips smuggled to China, in which he denied responsibility and blamed other officials.",
-      "url": "https://podcasts.apple.com/us/podcast/defiance-and-blame-the-commerce-secretary-goes/id1200361736?i=1000808203360"
+      "summary": "\"Idealism, Capitalism and the Law Firm That Cut a Deal With Trump\" (Dec 23) — investigative reporter Michael S. Schmidt on how Paul Weiss went from resisting the president to striking a deal with the White House, a likely focus as Democrats prepare to investigate Trump's campaign against institutions.",
+      "url": "https://podcasts.apple.com/bb/podcast/idealism-capitalism-and-the-law-firm-that-cut/id1200361736?i=1000809051858"
     },
     {
       "show": "The Rest Is Politics: US",
-      "summary": "\"The Epstein Files Might Have Finally Ruined Trump\" (Dec 18) — Katty Kay and Anthony Scaramucci ask why Trump vetoed the Epstein bill, whether the override shows he is losing his grip on Republicans, and how Lutnick fared in the Senate.",
-      "url": "https://podcasts.apple.com/us/podcast/the-epstein-files-might-have-finally-ruined-trump/id1743030473?i=1000808205525"
+      "summary": "\"Mocked By MAGA: Is JD Vance Finished?\" (Dec 21) — Katty Kay and Anthony Scaramucci on how Vance handled being heckled at Turning Point USA's AmericaFest, whether he can distance himself from Trump before a 2028 run, and claims about Melania Trump and Jeffrey Epstein.",
+      "url": "https://podcasts.apple.com/gb/podcast/mocked-by-maga-is-jd-vance-finished/id1743030473?i=1000808707268"
+    },
+    {
+      "show": "Checks and Balance (The Economist)",
+      "summary": "\"The politics of presidential libraries\" (Dec 18) — how presidential libraries preserve, and sometimes reshape, White House history, and what the best of them reveal about how American history is written.",
+      "url": "https://shows.acast.com/checksandbalance/episodes/the-politics-of-presidential-libraries"
     }
   ],
-  "wildcard": "Among the bills listed for the House's last voting day of this Congress, Dec. 21: the DEATH BETS Act, barring prediction markets from taking bets on deaths, assassinations and war, and the Baby Changing on Board Act, requiring Amtrak to fit baby changing tables on its trains (Punchbowl News, Dec. 21).",
+  "wildcard": "Lauren Boebert resigned from the House moments after its last vote of the year, saying she didn't want to \"siphon money from the taxpayers\" for her final two weeks. Asked when she would start her next job, she said: \"I guess if I start posting to Cameo tonight, it's tonight.\" Her Cameo profile showed personalised videos at $138 each (CNN via ABC7, Dec. 22).",
   "week_photo": {
     "src": "photos/2026-12-14-g20-family-photo.jpg",
     "alt": "President Trump stands at the centre of G20 leaders on red-carpeted steps for the family photo at Trump National Doral, Miami, with flags along the balcony behind them, on December 14, 2026.",
@@ -75,31 +75,27 @@
     "link": "https://www.flickr.com/photos/whitehouse/55716713015/",
     "position": "50% 60%"
   },
-  "context": "Trump hosted the G20 summit at his Doral resort near Miami on Dec. 14–15, closing it with a \"Doral Declaration\" that Brazil declined to endorse; critics raised ethics concerns about the venue, while the White House said the event was run at cost. Commerce Secretary Howard Lutnick told senators on Dec. 17 that Nvidia chips are being smuggled to China and blamed cabinet colleagues for enforcement failures, yet technology shares rallied, with the Nasdaq up about 5.5% on the week. The Iran war went on, with 14 vessels reported hit by Iranian forces in under a week and talks stalled. In New York on Dec. 18, Luigi Mangione was sentenced to 35 years and five months on federal charges over the 2024 killing of UnitedHealthcare chief Brian Thompson.",
+  "context": "The week ended with the U.S. striking Cuba: after days of Caribbean exercises and at least 22 Air Force refuelling tankers flying into Florida, F-35s hit drone facilities in Havana early on Dec. 28, in what AP calls the most direct U.S.-Cuba confrontation since the Bay of Pigs. Lawmakers in both parties, including Republicans Rand Paul and Bill Cassidy, had warned that Congress had not authorised military action. Christmas storms on both coasts cancelled more than 700 U.S. flights on Dec. 25 and cut power to hundreds of thousands of East Coast homes and businesses. Washington is now in transition: Democrats take control of both chambers on Jan. 3, and Gavin Newsom hands California's governorship to Xavier Becerra on Jan. 4.",
   "context_sources": [
     {
-      "label": "CBS News Miami: G20 summit",
-      "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
+      "label": "Yahoo News: lawmakers warn against attacking Cuba",
+      "url": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html"
     },
     {
-      "label": "The Hill (via Yahoo News): G20 ethics questions",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-faces-ethics-questions-world-110048839.html"
+      "label": "PBS NewsHour (AP): U.S. strikes on Cuba",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
     },
     {
-      "label": "ABC News: Lutnick testimony",
-      "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
+      "label": "PBS NewsHour (AP): Christmas storms",
+      "url": "https://pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power"
     },
     {
-      "label": "Yahoo Finance: markets, Dec. 18",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+      "label": "NJ.com (via Yahoo News): new Congress",
+      "url": "https://www.yahoo.com/news/politics/articles/democrats-shattered-decades-old-records-140125695.html"
     },
     {
-      "label": "Washington Post (via Political Wire): Iran attacks",
-      "url": "https://politicalwire.com/2026/12/19/iran-escalates-attacks/"
-    },
-    {
-      "label": "PBS NewsHour: Mangione sentenced",
-      "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo"
+      "label": "ABC7 Los Angeles: Newsom leaves office",
+      "url": "https://abc7.com/story/gavin-newsom-says-family-kamala-harris-stand-between-2028-run-president/20191326/"
     }
   ]
 }

@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-28T12:54:02Z",
+  "phase": "post-election",
+  "ballot_label": "House result",
+  "ballot": "Final: Democrats 260, Republicans 175, the party's largest majority since 1990. Hakeem Jeffries is set to become speaker when the new Congress begins on Jan. 3 (NJ.com via Yahoo News, Dec. 26). Colorado Republican Lauren Boebert, who lost in November, resigned her seat with immediate effect on Dec. 21 (CNN via ABC7, Dec. 22)",
+  "ballot_short": "Final: Dem 260 · GOP 175",
+  "senate_label": "Senate",
+  "senate": "Democrats, who flipped nine seats, take control on Jan. 3; Chuck Schumer refers to a 56-seat Democratic caucus (NJ.com via Yahoo News, Dec. 26). Schumer has promised a Senate investigation of the planned $25 million sale of the Red Cross headquarters to Trump's presidential library foundation (ABC News, Dec. 22)",
+  "approval_label": "Trump approval (polls)",
+  "approval": "Economist/YouGov, Dec. 18–21: 33% of adult citizens approve, a net rating of −28 (YouGov); RealClearPolling lists the same survey at 36% approve, 62% disapprove. Morning Consult (listed Dec. 21) had 42% and 56%, and Rasmussen Reports (listed Dec. 24) 40% and 57% among likely voters. In the same YouGov poll, 68% said Trump should seek Congress's authorization before using military force in Cuba. Average: RealClearPolling 37.7% approve, 60.0% disapprove (as shown Dec. 28)",
+  "approval_short": "37.7% · RCP average, Dec 28",
+  "gop_2028": "Vance, Rubio",
+  "dem_2028": "Harris, Newsom, Buttigieg, Beshear, Khanna, Pritzker",
+  "ledger_source": "House via NJ.com/Yahoo News (Dec. 26) and CNN/ABC7 (Dec. 22), Senate via NJ.com/Yahoo News (Dec. 26) and ABC News (Dec. 22), Economist/YouGov via YouGov (Dec. 18–21), individual polls and average via RealClearPolling (Dec. 28)",
+  "headlines": [
+    {
+      "outlet": "CBS News",
+      "headline": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+      "short": "U.S. jets strike drone sites in Havana; Cuba calls it \"unjustified\".",
+      "summary": "U.S. F-35s struck four warehouse units in Havana that officials said housed Cuban military underwater and aerial drones, from 2 a.m. Eastern on Dec. 28. Trump said 32 guided bombs were dropped with no ground troops involved; officials called the operation limited, with no further strikes planned. Cuban President Miguel Díaz-Canel said one person was injured and called the attack \"limited but completely unjustified\". Hakeem Jeffries had warned against \"a war of aggression\", and Republican Sen. Mike Lee asked why no authorization or declaration of war was sought. AP (via PBS) notes it is the third major U.S. military action this year, after the seizure of Venezuela's Nicolás Maduro and the war with Iran.",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+      "outlet": "ABC News",
+      "headline": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash",
+      "short": "Planned $25M sale of the Red Cross HQ to Trump's library draws objections.",
+      "summary": "The General Services Administration agreed to sell the block holding the American Red Cross headquarters, across from the Ellipse, to the Trump Presidential Library Foundation, led by Eric Trump, subject to 90 days of due diligence. D.C.'s tax office values the property at $111 million; an administration-commissioned appraisal put it at $17.2 million. Trump says the building would expand a cramped White House complex. Red Cross CEO Cliff Holtz said it was not consulted and sees \"no legal basis\" for the sale, citing its congressional charter; the GSA says the deal follows all applicable laws. Jeffries and Schumer called it self-dealing (Dec. 22).",
+      "url": "https://www.goodmorningamerica.com/news/story/trump-administration-agrees-sell-red-cross-buildings-presidents-139114099"
+    },
+    {
+      "outlet": "AP (via Spectrum News)",
+      "headline": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "short": "Judge pauses plan to deport more than 4,400 Somali refugees.",
+      "summary": "U.S. District Judge Myong Joun in Boston granted a stay through Jan. 8 of a plan, based on a determination by Secretary of State Marco Rubio, to deport Somali refugees who do not have permanent residence, more than 4,400 people. Advocates say many lack green cards because the administration stopped processing their applications. The State Department said Somali nationals are \"inherently impossible to screen or vet properly\" because Somalia lacks a central authority to issue reliable identity documents (Dec. 23).",
+      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/federal-judge-halts-trump-administration-s-plan-to-deport-thousands-of-somali-refugees"
+    },
+    {
+      "outlet": "ABC7 Los Angeles",
+      "headline": "Newsom says family, Kamala Harris stand between him and 2028 run for president",
+      "short": "Newsom repeats he won't run in 2028 if Harris does.",
+      "summary": "California Gov. Gavin Newsom, who leaves office on Jan. 4, said his family and whether Kamala Harris runs are what stand between him and a 2028 campaign. He reaffirmed his September pledge not to run if she does, saying she \"earned that right\", and said the two have exchanged texts and voicemails but not sat down together. \"The only thing that will truly settle me is my kids and my wife,\" he said. Harris's spokesperson did not respond before publication (Dec. 23).",
+      "url": "https://abc7.com/story/gavin-newsom-says-family-kamala-harris-stand-between-2028-run-president/20191326/"
+    },
+    {
+      "outlet": "ABC News",
+      "headline": "With AOC out, progressives bet on a race to the top in 2028 presidential field",
+      "short": "With Ocasio-Cortez running for Senate, progressives eye Khanna and Pritzker.",
+      "summary": "After Alexandria Ocasio-Cortez chose a Senate run over a presidential bid, progressive groups are weighing Rep. Ro Khanna, Illinois Gov. JB Pritzker, Michigan Sen.-elect Abdul El-Sayed and labor leaders Shawn Fain and Sara Nelson. El-Sayed says he will serve his full term; Nelson has not ruled out a run. Moderates considering bids include Pete Buttigieg, Elissa Slotkin, Andy Beshear and Rahm Emanuel, and Kamala Harris is also weighing one. Some operatives argue fears of a split progressive vote are overblown because several moderates are expected to run (Dec. 22).",
+      "url": "https://abcnews.com/Politics/aoc-progressives-bet-race-top-2028-presidential-field/story?id=139045262"
+    }
+  ],
+  "podcasts": [
+    {
+      "show": "The Daily (New York Times)",
+      "summary": "\"Idealism, Capitalism and the Law Firm That Cut a Deal With Trump\" (Dec 23) — investigative reporter Michael S. Schmidt on how Paul Weiss went from resisting the president to striking a deal with the White House, a likely focus as Democrats prepare to investigate Trump's campaign against institutions.",
+      "url": "https://podcasts.apple.com/bb/podcast/idealism-capitalism-and-the-law-firm-that-cut/id1200361736?i=1000809051858"
+    },
+    {
+      "show": "The Rest Is Politics: US",
+      "summary": "\"Mocked By MAGA: Is JD Vance Finished?\" (Dec 21) — Katty Kay and Anthony Scaramucci on how Vance handled being heckled at Turning Point USA's AmericaFest, whether he can distance himself from Trump before a 2028 run, and claims about Melania Trump and Jeffrey Epstein.",
+      "url": "https://podcasts.apple.com/gb/podcast/mocked-by-maga-is-jd-vance-finished/id1743030473?i=1000808707268"
+    },
+    {
+      "show": "Checks and Balance (The Economist)",
+      "summary": "\"The politics of presidential libraries\" (Dec 18) — how presidential libraries preserve, and sometimes reshape, White House history, and what the best of them reveal about how American history is written.",
+      "url": "https://shows.acast.com/checksandbalance/episodes/the-politics-of-presidential-libraries"
+    }
+  ],
+  "wildcard": "Lauren Boebert resigned from the House moments after its last vote of the year, saying she didn't want to \"siphon money from the taxpayers\" for her final two weeks. Asked when she would start her next job, she said: \"I guess if I start posting to Cameo tonight, it's tonight.\" Her Cameo profile showed personalised videos at $138 each (CNN via ABC7, Dec. 22).",
+  "week_photo": {
+    "src": "photos/2026-12-14-g20-family-photo.jpg",
+    "alt": "President Trump stands at the centre of G20 leaders on red-carpeted steps for the family photo at Trump National Doral, Miami, with flags along the balcony behind them, on December 14, 2026.",
+    "caption": "Trump and G20 leaders at Doral, Miami, Dec 14 — Official White House Photo",
+    "long_caption": "President Trump with G20 leaders for the summit family photo at Trump National Doral, Miami, December 14, 2026 — Official White House Photo by Daniel Torok, United States Government Work",
+    "link": "https://www.flickr.com/photos/whitehouse/55716713015/",
+    "position": "50% 60%"
+  },
+  "context": "The week ended with the U.S. striking Cuba: after days of Caribbean exercises and at least 22 Air Force refuelling tankers flying into Florida, F-35s hit drone facilities in Havana early on Dec. 28, in what AP calls the most direct U.S.-Cuba confrontation since the Bay of Pigs. Lawmakers in both parties, including Republicans Rand Paul and Bill Cassidy, had warned that Congress had not authorised military action. Christmas storms on both coasts cancelled more than 700 U.S. flights on Dec. 25 and cut power to hundreds of thousands of East Coast homes and businesses. Washington is now in transition: Democrats take control of both chambers on Jan. 3, and Gavin Newsom hands California's governorship to Xavier Becerra on Jan. 4.",
+  "context_sources": [
+    {
+      "label": "Yahoo News: lawmakers warn against attacking Cuba",
+      "url": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html"
+    },
+    {
+      "label": "PBS NewsHour (AP): U.S. strikes on Cuba",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+    },
+    {
+      "label": "PBS NewsHour (AP): Christmas storms",
+      "url": "https://pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power"
+    },
+    {
+      "label": "NJ.com (via Yahoo News): new Congress",
+      "url": "https://www.yahoo.com/news/politics/articles/democrats-shattered-decades-old-records-140125695.html"
+    },
+    {
+      "label": "ABC7 Los Angeles: Newsom leaves office",
+      "url": "https://abc7.com/story/gavin-newsom-says-family-kamala-harris-stand-between-2028-run-president/20191326/"
+    }
+  ]
+}
